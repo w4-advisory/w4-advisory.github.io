@@ -1,5 +1,101 @@
 [
   {
+    "title": "CVE-2026-138051: A security vulnerability has been detected in OpenAirInterface oai-cn5g-upf up to 2.2.2. This issue affects the function pfcp_user_id_ie::load_from of the file…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138051",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-upf up to 2.2.2. This issue affects the function pfcp_user_id_ie::load_from of the file pfcp/3gpp_29.244.hpp of the component PFCP N4 User ID IE Type 141 Parser. The manipulation leads to heap-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been disc",
+    "published": "2026-11-28",
+    "published_at": "2026-11-28T14:17:50.460000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-138051#published",
+    "id": "40332d957a45cbd8",
+    "added_on": "2026-11-28",
+    "aliases": [
+      {
+        "title": "CVE-2026-138051: A security vulnerability has been detected in OpenAirInterface oai-cn5g-upf up to 2.2.2. This issue affects the function pfcp_user_id_ie::load_from of the file…",
+        "url": "https://github.com/advisories/GHSA-q7c8-gvvw-3pmg",
+        "source": "GitHub Security Advisories",
+        "published": "2026-11-28"
+      }
+    ],
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-138051",
+    "image_fallback": "assets/news/70ccb43c8d845cf4194a85ac.svg",
+    "image": "assets/news/70ccb43c8d845cf4194a85ac.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-138050: A weakness has been identified in OpenAirInterface oai-cn5g-udr up to 2.2.2. This vulnerability affects unknown code of the file src/udr_app/database/mysql_db.cpp of the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138050",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "A weakness has been identified in OpenAirInterface oai-cn5g-udr up to 2.2.2. This vulnerability affects unknown code of the file src/udr_app/database/mysql_db.cpp of the component Nudr_DR. Executing a manipulation of the argument ueId can lead to sql injection. The attack may be launched remotely. The exploit has been made available to the public and could b",
+    "published": "2026-11-28",
+    "published_at": "2026-11-28T14:17:49.773000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-138050#published",
+    "id": "0baf7c70689e2e12",
+    "added_on": "2026-11-28",
+    "aliases": [
+      {
+        "title": "CVE-2026-138050: A weakness has been identified in OpenAirInterface oai-cn5g-udr up to 2.2.2. This vulnerability affects unknown code of the file src/udr_app/database/mysql_db.cpp of the…",
+        "url": "https://github.com/advisories/GHSA-jfvg-vhq7-x9r5",
+        "source": "GitHub Security Advisories",
+        "published": "2026-11-28"
+      }
+    ],
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-138050",
+    "image_fallback": "assets/news/3b192731c46446ec813f2943.svg",
+    "image": "assets/news/3b192731c46446ec813f2943.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-138052: A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.2.2. Impacted is the function amf_sbi::discover_smf of the file src/amf-app/amf_sbi.cpp of the…",
+    "url": "https://github.com/advisories/GHSA-9j8x-235v-rm84",
+    "source": "GitHub Security Advisories",
+    "origin": "advisory",
+    "summary": "A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.2.2. Impacted is the function amf_sbi::discover_smf of the file src/amf-app/amf_sbi.cpp of the component AMF. The manipulation results in denial of service. The attack can be executed remotely. The exploit is now public and may be used. The patch is identified as 1eabe18bf0cb5a248e0429f4da",
+    "published": "2026-11-28",
+    "published_at": "2026-11-28T13:45:16.341000+00:00",
+    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-138052#datePublished",
+    "id": "62f5e5c7d43bf94d",
+    "added_on": "2026-11-28",
+    "aliases": [
+      {
+        "title": "CVE-2026-138052: A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.2.2. Impacted is the function amf_sbi::discover_smf of the file src/amf-app/amf_sbi.cpp of the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138052",
+        "source": "NIST NVD",
+        "published": "2026-11-28"
+      }
+    ],
+    "article_url": "https://github.com/advisories/GHSA-9j8x-235v-rm84",
+    "image_fallback": "assets/news/17225f8273bd33a53bb7cc1c.svg",
+    "image": "assets/news/17225f8273bd33a53bb7cc1c.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-138049: A security flaw has been discovered in OpenAirInterface oai-cn5g-nrf up to 2.2.1. This affects the function notify_subscribed_event of the file…",
+    "url": "https://github.com/advisories/GHSA-wmqg-mpwj-hx77",
+    "source": "GitHub Security Advisories",
+    "origin": "advisory",
+    "summary": "A security flaw has been discovered in OpenAirInterface oai-cn5g-nrf up to 2.2.1. This affects the function notify_subscribed_event of the file src/nrf_app/nrf_client.cpp of the component NRF. Performing a manipulation results in null pointer dereference. The attack may be initiated remotely. The exploit has been released to the public and may be used for at",
+    "published": "2026-11-28",
+    "published_at": "2026-11-28T13:00:22.744000+00:00",
+    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-138049#datePublished",
+    "id": "979a85aa7edf4fe4",
+    "added_on": "2026-11-28",
+    "aliases": [
+      {
+        "title": "CVE-2026-138049: A security flaw has been discovered in OpenAirInterface oai-cn5g-nrf up to 2.2.1. This affects the function notify_subscribed_event of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138049",
+        "source": "NIST NVD",
+        "published": "2026-11-28"
+      }
+    ],
+    "article_url": "https://github.com/advisories/GHSA-wmqg-mpwj-hx77",
+    "image_fallback": "assets/news/4b26d21ec6ae9ae9ddc30f9e.svg",
+    "image": "assets/news/4b26d21ec6ae9ae9ddc30f9e.svg",
+    "image_kind": "headline"
+  },
+  {
     "title": "CVE-2026-137684: A security flaw has been discovered in eosphoros-ai DB-GPT up to 0.8.3. This affects the function editor_sql_run of the file…",
     "url": "https://github.com/advisories/GHSA-jh6m-rp4m-7gj5",
     "source": "GitHub Security Advisories",
@@ -1383,74 +1479,5 @@
     "image_fallback": "assets/news/ccf079fff4a5e54ec62a0cd4.svg",
     "image": "assets/news/ccf079fff4a5e54ec62a0cd4.svg",
     "image_kind": "headline"
-  },
-  {
-    "title": "CVE-2026-123478: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Meow Apps AI Engine ai-engine allows Stored XSS.This issue affects…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123478",
-    "source": "NIST NVD",
-    "origin": "advisory",
-    "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Meow Apps AI Engine ai-engine allows Stored XSS.This issue affects AI Engine: from n/a through 3.9.1.",
-    "published": "2026-11-11",
-    "published_at": "2026-11-11T11:17:16.603000+00:00",
-    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123478#published",
-    "id": "bc84726c918acbbd",
-    "added_on": "2026-11-11",
-    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-123478",
-    "image_fallback": "assets/news/bddb444636c28d53da51ecdc.svg",
-    "image": "assets/news/bddb444636c28d53da51ecdc.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "Anthropic says a key AI safety alarm has been triggered, days before its IPO",
-    "url": "https://finance.yahoo.com/markets/article/anthropic-says-a-key-ai-safety-alarm-has-been-triggered-days-before-its-ipo-171519615.html",
-    "source": "finance.yahoo.com",
-    "origin": "hn",
-    "summary": "Anthropic's new IPO filing says AI is now accelerating its own research to the point that it's triggering one of the company's key safety alarms.",
-    "hn_score": 4,
-    "discussion_url": "https://news.ycombinator.com/item?id=50456668",
-    "article_url": "https://finance.yahoo.com/markets/article/anthropic-says-a-key-ai-safety-alarm-has-been-triggered-days-before-its-ipo-171519615.html",
-    "published": "2026-11-11",
-    "published_at": "2026-11-11T06:00:53+00:00",
-    "date_source": "https://finance.yahoo.com/markets/article/anthropic-says-a-key-ai-safety-alarm-has-been-triggered-days-before-its-ipo-171519615.html#publisher-metadata",
-    "id": "086a8742ddedf17f",
-    "added_on": "2026-11-11",
-    "image_fallback": "assets/news/370de636ef46bdeb3d4a5409.svg",
-    "image": "assets/news/be30965085e8de6224225888.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://s.yimg.com/lo/mysterio/api/b05e3a3b0f80b36a0d2138fc4eabb426e5744e66099eadfedba3a95631c7d905/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F31b7444f-8be1-421a-9547-5a5c2696b0e2"
-  },
-  {
-    "title": "How to Evaluate AI Agent Cybersecurity Capabilities",
-    "url": "https://www.wiz.io/blog/cyber-model-arena-ai-benchmark",
-    "source": "Wiz Research",
-    "origin": "research",
-    "summary": "A tutorial for building a benchmark for offensive agents, based on how we built the Wiz Cyber Model Arena",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T16:03:25+00:00",
-    "date_source": "https://www.wiz.io/blog/cyber-model-arena-ai-benchmark#publisher-metadata",
-    "article_url": "https://www.wiz.io/blog/cyber-model-arena-ai-benchmark",
-    "id": "a1e38ef53bc1c673",
-    "added_on": "2026-11-10",
-    "image_fallback": "assets/news/01e8fb3bc63325cbbf600415.svg",
-    "image": "assets/news/372e30c4388838d40c7516c6.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://www.datocms-assets.com/75231/1793820803-benchmark-2x.png?fm=webp"
-  },
-  {
-    "title": "Introducing JFrog Threat Hub: Turning Vulnerability Intelligence into Blast Radius Analysis",
-    "url": "https://jfrog.com/blog/threat-hub-turns-vulnerability-intelligence-into-blast-radius-analysis/",
-    "source": "JFrog Security",
-    "origin": "research",
-    "summary": "A new supply chain attack hits the news. A CVE with a dramatic name starts trending. A malicious package turns up in npm, PyPI, and Hugging Face. Within minutes, your Slack channels fill up, your CISO wants an update, and someone asks the question every DevSecOps professional dreads: “How are we affected?” Providing a definitive …",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T14:26:26+00:00",
-    "date_source": "https://jfrog.com/blog/threat-hub-turns-vulnerability-intelligence-into-blast-radius-analysis/#publisher-metadata",
-    "article_url": "https://jfrog.com/blog/threat-hub-turns-vulnerability-intelligence-into-blast-radius-analysis/",
-    "id": "6dc7299463ce5013",
-    "added_on": "2026-11-10",
-    "image_fallback": "assets/news/c3e75cd2a862c1533ef2f11b.svg",
-    "image": "assets/news/54d7bce8f9d6c33f2cce7bc8.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://speedmedia2.jfrog.com/08612fe1-9391-4cf3-ac1a-6dd49c36b276/jfrog.com/wp-content/uploads/2026/11/JF_Banner_Introducing-JFrog-Threat-Hub_1200X628-1.png"
   }
 ]
