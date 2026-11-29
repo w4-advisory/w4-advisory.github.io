@@ -1426,5 +1426,56 @@
         "published": "2026-11-28"
       }
     ]
+  },
+  {
+    "id": "403dc44a9d0076f3",
+    "title": "CVE-2026-138207: A flaw has been found in letta-ai letta-code up to 0.34.71. This issue affects the function loadPermissions of the file src/permissions/loader.ts of the component…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138207",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-138207",
+    "source": "NIST NVD",
+    "published": "2026-11-29",
+    "summary": "A flaw has been found in letta-ai letta-code up to 0.34.71. This issue affects the function loadPermissions of the file src/permissions/loader.ts of the component Permission Loader. This manipulation causes incorrect control flow scoping. The attack needs to be launched locally. The exploit has been published and may be used. The pull request to fix this iss",
+    "aliases": [
+      {
+        "title": "CVE-2026-138207: A flaw has been found in letta-ai letta-code up to 0.34.71. This issue affects the function loadPermissions of the file src/permissions/loader.ts of the component…",
+        "url": "https://github.com/advisories/GHSA-75v4-33m7-v829",
+        "source": "GitHub Security Advisories",
+        "published": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "7a53479aa85ec79b",
+    "title": "CVE-2026-138111: A security vulnerability has been detected in Armur-Ai Pentest-Swarm-AI up to 0.3.7. Affected by this issue is the function executeWithVars of the file…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138111",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-138111",
+    "source": "NIST NVD",
+    "published": "2026-11-29",
+    "summary": "A security vulnerability has been detected in Armur-Ai Pentest-Swarm-AI up to 0.3.7. Affected by this issue is the function executeWithVars of the file internal/agent/exploit/executor.go of the component Exploit Executor. Such manipulation leads to improper authorization. The attack may be performed from remote. The exploit has been disclosed publicly and ma",
+    "aliases": [
+      {
+        "title": "CVE-2026-138111: A security vulnerability has been detected in Armur-Ai Pentest-Swarm-AI up to 0.3.7. Affected by this issue is the function executeWithVars of the file…",
+        "url": "https://github.com/advisories/GHSA-gcgv-wg49-4r9x",
+        "source": "GitHub Security Advisories",
+        "published": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "38ada5e3467ea38f",
+    "title": "CVE-2026-138108: A vulnerability was identified in plexand-ai plandex up to 2.2.1. This impacts the function GetPlanSettings of the file app/server/db/settings_helpers.go of the…",
+    "url": "https://github.com/advisories/GHSA-cm5h-mw29-chgw",
+    "article_url": "https://github.com/advisories/GHSA-cm5h-mw29-chgw",
+    "source": "GitHub Security Advisories",
+    "published": "2026-11-29",
+    "summary": "A vulnerability was identified in plexand-ai plandex up to 2.2.1. This impacts the function GetPlanSettings of the file app/server/db/settings_helpers.go of the component Server. The manipulation leads to not failing securely. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The project was informed of the p",
+    "aliases": [
+      {
+        "title": "CVE-2026-138108: A vulnerability was identified in plexand-ai plandex up to 2.2.1. This impacts the function GetPlanSettings of the file app/server/db/settings_helpers.go of the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138108",
+        "source": "NIST NVD",
+        "published": "2026-11-29"
+      }
+    ]
   }
 ]
