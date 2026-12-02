@@ -1,5 +1,110 @@
 [
   {
+    "title": "CVE-2026-59336: Applications using spring-ai-bedrock-converse to build multi-modal chat requests for Amazon Bedrock are vulnerable to a Server-Side Request Forgery (SSRF) attack via…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59336",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "Applications using spring-ai-bedrock-converse to build multi-modal chat requests for Amazon Bedrock are vulnerable to a Server-Side Request Forgery (SSRF) attack via media URLs. This is due to an incomplete blocklist in URLValidator.isBlockedAddress(InetAddress) , the shared predicate used by every SSRF defense layer in the media-fetching path. The predicate",
+    "published": "2026-12-02",
+    "published_at": "2026-12-02T08:17:39.080000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-59336#published",
+    "id": "bd8ea8de59db9bb7",
+    "added_on": "2026-12-02",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-59336",
+    "image_fallback": "assets/news/aff2b1007aa2f00e4d4c0369.svg",
+    "image": "assets/news/aff2b1007aa2f00e4d4c0369.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "source": "The Hacker News",
+    "origin": "news",
+    "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adj",
+    "published": "2026-12-02",
+    "published_at": "2026-12-02T06:22:00+00:00",
+    "date_source": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html#publisher-metadata",
+    "article_url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "id": "3821056ce961c81f",
+    "added_on": "2026-12-02",
+    "image_fallback": "assets/news/32fa368d3df9ee74cb7bab16.svg",
+    "image": "assets/news/a67ce314aca08afde2dca83f.webp",
+    "image_kind": "publisher",
+    "image_origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg"
+  },
+  {
+    "title": "CVE-2026-136657: IBM ContextForge MCP Gateway could allow an authenticated user to conduct server-side request forgery (SSRF) attacks, caused by improper pinning of resolved addresses…",
+    "url": "https://github.com/advisories/GHSA-53pm-5288-63jw",
+    "source": "GitHub Security Advisories",
+    "origin": "advisory",
+    "summary": "IBM ContextForge MCP Gateway could allow an authenticated user to conduct server-side request forgery (SSRF) attacks, caused by improper pinning of resolved addresses for user-supplied MCP server URLs. An attacker could exploit this vulnerability to list and invoke tools on internal MCP servers reachable from the gateway.",
+    "published": "2026-12-02",
+    "published_at": "2026-12-02T02:36:39.003000+00:00",
+    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-136657#datePublished",
+    "id": "898489f95d4a66da",
+    "added_on": "2026-12-02",
+    "aliases": [
+      {
+        "title": "CVE-2026-136657: IBM ContextForge MCP Gateway could allow an authenticated user to conduct server-side request forgery (SSRF) attacks, caused by improper pinning of resolved addresses…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136657",
+        "source": "NIST NVD",
+        "published": "2026-12-02"
+      }
+    ],
+    "article_url": "https://github.com/advisories/GHSA-53pm-5288-63jw",
+    "image_fallback": "assets/news/54d143fff0dfaead0e6eede4.svg",
+    "image": "assets/news/54d143fff0dfaead0e6eede4.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-141600: CyberPanel 2.4.2 before 3.0.12 contains an OS command injection vulnerability in the AI Scanner worker file API in aiScanner/api.py that allows holders of a scan…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141600",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "CyberPanel 2.4.2 before 3.0.12 contains an OS command injection vulnerability in the AI Scanner worker file API in aiScanner/api.py that allows holders of a scan file-access token or scanner API key to execute shell commands. Attackers can supply a path containing double quotes and command substitution to the list, content, or file handlers, bypassing secure",
+    "published": "2026-12-02",
+    "published_at": "2026-12-02T02:17:43.530000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-141600#published",
+    "id": "c7a04dd74ab4c6c9",
+    "added_on": "2026-12-02",
+    "aliases": [
+      {
+        "title": "CVE-2026-141600: CyberPanel 2.4.2 before 3.0.12 contains an OS command injection vulnerability in the AI Scanner worker file API in aiScanner/api.py that allows holders of a scan…",
+        "url": "https://github.com/advisories/GHSA-8hwp-77gp-rh5w",
+        "source": "GitHub Security Advisories",
+        "published": "2026-12-02"
+      }
+    ],
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-141600",
+    "image_fallback": "assets/news/a3e22279eac91618ad5284a8.svg",
+    "image": "assets/news/a3e22279eac91618ad5284a8.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-141591: mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp that fails to block IPv4-mapped IPv6…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141591",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp that fails to block IPv4-mapped IPv6 addresses. Attackers controlling URLs passed to fetch tools can use hex-form IPv6 literals, trailing-dot localhost, or *.localhost names to reach loopback services, internal hosts, and cloud metad",
+    "published": "2026-12-02",
+    "published_at": "2026-12-02T02:17:42.013000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-141591#published",
+    "id": "f66e5fa71cc3229e",
+    "added_on": "2026-12-02",
+    "aliases": [
+      {
+        "title": "CVE-2026-141591: mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp that fails to block IPv4-mapped IPv6…",
+        "url": "https://github.com/advisories/GHSA-ppjf-mrw7-5wm8",
+        "source": "GitHub Security Advisories",
+        "published": "2026-12-02"
+      }
+    ],
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-141591",
+    "image_fallback": "assets/news/fc76161e4d4fad952d6dac96.svg",
+    "image": "assets/news/fc76161e4d4fad952d6dac96.svg",
+    "image_kind": "headline"
+  },
+  {
     "title": "CVE-2026-138207: A flaw has been found in letta-ai letta-code up to 0.34.71. This issue affects the function loadPermissions of the file src/permissions/loader.ts of the component…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138207",
     "source": "NIST NVD",
@@ -1413,85 +1518,5 @@
     "image": "assets/news/cf46082a11941dcd40d2a54f.webp",
     "image_kind": "publisher",
     "image_origin": "https://www.securityweek.com/wp-content/uploads/2025/11/OpenAI.jpeg"
-  },
-  {
-    "title": "Trained to betray: How post-training supply chain attacks hijack coding agents",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/",
-    "source": "Microsoft Security",
-    "origin": "research",
-    "summary": "Microsoft Defender Research and the AI Red Team discuss how poisoned datasets and poisoned model checkpoints can trigger remote code execution and other malicious activities.",
-    "published": "2026-11-12",
-    "published_at": "2026-11-12T17:00:00+00:00",
-    "date_source": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/#publisher-metadata",
-    "article_url": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/",
-    "id": "ff1533857573e744",
-    "added_on": "2026-11-12",
-    "image_fallback": "assets/news/579a3723afd84f1314594804.svg",
-    "image": "assets/news/dde8d5c6787951171bb2aafd.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_AI-agents.jpg"
-  },
-  {
-    "title": "Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil Society Sectors",
-    "url": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/",
-    "source": "Unit 42",
-    "origin": "research",
-    "summary": "Our analysis of how attackers used the open-source Cairn AI agent framework to autonomously breach semiconductor, defense and civic targets.",
-    "published": "2026-11-12",
-    "published_at": "2026-11-12T15:00:31+00:00",
-    "date_source": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/#publisher-metadata",
-    "article_url": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/",
-    "id": "afc81af16dd0cb13",
-    "added_on": "2026-11-12",
-    "image_fallback": "assets/news/1c06e3721c6089aaa73671c8.svg",
-    "image": "assets/news/378b1a1c06161258a34d74b5.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/AdobeStock_992950050-5.jpg"
-  },
-  {
-    "title": "Inside an AI Attack Against a US Retailer",
-    "url": "https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer",
-    "source": "Dark Reading",
-    "origin": "news",
-    "summary": "When hand-typed commands failed to breach a US retailer, the attacker turned to AI-generated scripts, achieving lateral movement in minutes.",
-    "published": "2026-11-12",
-    "published_at": "2026-11-12T11:00:00+00:00",
-    "date_source": "https://www.darkreading.com/rss.xml#feed-published",
-    "id": "669a96cc657d93e2",
-    "added_on": "2026-11-12",
-    "image_fallback": "assets/news/a22e42b0b9e230fac5499d5f.svg",
-    "image": "assets/news/a22e42b0b9e230fac5499d5f.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "CVE-2026-118531: The Directorist: AI-Powered Business Directory, Listings & Classified Ads WordPress plugin before 8.11.1 does not prevent a listing's own author from changing its status…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118531",
-    "source": "NIST NVD",
-    "origin": "advisory",
-    "summary": "The Directorist: AI-Powered Business Directory, Listings & Classified Ads WordPress plugin before 8.11.1 does not prevent a listing's own author from changing its status from pending to published, allowing users with a Subscriber-level account and above to bypass the administrator's listing moderation and publish their own pending listings.",
-    "published": "2026-11-12",
-    "published_at": "2026-11-12T06:17:11.850000+00:00",
-    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-118531#published",
-    "id": "7581eb93c8ba33b5",
-    "added_on": "2026-11-12",
-    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-118531",
-    "image_fallback": "assets/news/4d9e763f49e6ca56787f8ef4.svg",
-    "image": "assets/news/4d9e763f49e6ca56787f8ef4.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "Supporting research on AI and children’s safety",
-    "url": "https://openai.com/index/children-first-declaration",
-    "source": "OpenAI",
-    "origin": "research",
-    "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-    "published": "2026-11-12",
-    "published_at": "2026-11-12T00:00:00+00:00",
-    "date_source": "https://openai.com/news/rss.xml#feed-published",
-    "id": "d7c1da8cb7dc41da",
-    "added_on": "2026-11-12",
-    "image_fallback": "assets/news/0265afb3bbb83810b1b15ab6.svg",
-    "image": "assets/news/0265afb3bbb83810b1b15ab6.svg",
-    "image_kind": "headline"
   }
 ]
