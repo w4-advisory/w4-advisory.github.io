@@ -1556,7 +1556,8 @@
     "article_url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
     "source": "BleepingComputer",
     "published": "2026-12-03",
-    "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]"
+    "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+    "aliases": []
   },
   {
     "id": "e2e13c5a0a2a2eb0",
@@ -1564,7 +1565,8 @@
     "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
     "source": "Dark Reading",
     "published": "2026-12-03",
-    "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms."
+    "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
+    "aliases": []
   },
   {
     "id": "1aa6b4263e527549",
@@ -1573,7 +1575,8 @@
     "article_url": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
     "source": "Help Net Security",
     "published": "2026-12-03",
-    "summary": "Akeyless has announced the general availability of Akeyless Identity & Secrets Intelligence. Enterprises can now uncover unmanaged identities, exposed credentials, and risky access across their environments. Contextual intelligence reveals how these exposures threaten critical systems and data, while AI-powered guidance accelerates remediation. With this lat"
+    "summary": "Akeyless has announced the general availability of Akeyless Identity & Secrets Intelligence. Enterprises can now uncover unmanaged identities, exposed credentials, and risky access across their environments. Contextual intelligence reveals how these exposures threaten critical systems and data, while AI-powered guidance accelerates remediation. With this lat",
+    "aliases": []
   },
   {
     "id": "8c5a048f1559f6de",
@@ -1582,7 +1585,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-126004",
     "source": "NIST NVD",
     "published": "2026-12-03",
-    "summary": "The JS Help Desk – AI-Powered Support & Ticketing System plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'jsticket_message' parameter in all versions up to, and including, 5.0.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages th"
+    "summary": "The JS Help Desk – AI-Powered Support & Ticketing System plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'jsticket_message' parameter in all versions up to, and including, 5.0.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages th",
+    "aliases": []
   },
   {
     "id": "885aae89ebe20f06",
@@ -1591,6 +1595,52 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-128867",
     "source": "NIST NVD",
     "published": "2026-12-03",
-    "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed custom component code, before the administrator-only check was a"
+    "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed custom component code, before the administrator-only check was a",
+    "aliases": []
+  },
+  {
+    "id": "0c179031d1f4d108",
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "article_url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "source": "spectrum.ieee.org",
+    "published": "2026-12-04",
+    "summary": "The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot"
+  },
+  {
+    "id": "ecb10715d56b1a3d",
+    "title": "DeepSeek may keep its most powerful AI models closed-source for safety",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety",
+    "article_url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety",
+    "source": "scmp.com",
+    "published": "2026-12-04",
+    "summary": "To determine whether a model crosses a red line, DeepSeek will evaluate its capabilities alongside potential users and deployment scenarios."
+  },
+  {
+    "id": "5c69e1ec276ba7a0",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "article_url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "source": "BleepingComputer",
+    "published": "2026-12-04",
+    "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]"
+  },
+  {
+    "id": "06b74a86aba0e4a4",
+    "title": "CVE-2026-118743: Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118743",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-118743",
+    "source": "NIST NVD",
+    "published": "2026-12-04",
+    "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network."
+  },
+  {
+    "id": "98356b0beb3c783e",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "article_url": "https://an.dywa.ng/ecc.html",
+    "source": "an.dywa.ng",
+    "published": "2026-12-04",
+    "summary": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statem"
   }
 ]
