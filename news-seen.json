@@ -1605,7 +1605,8 @@
     "article_url": "https://spectrum.ieee.org/anthropic-ipo-security",
     "source": "spectrum.ieee.org",
     "published": "2026-12-04",
-    "summary": "The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot"
+    "summary": "The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot",
+    "aliases": []
   },
   {
     "id": "ecb10715d56b1a3d",
@@ -1614,7 +1615,8 @@
     "article_url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety",
     "source": "scmp.com",
     "published": "2026-12-04",
-    "summary": "To determine whether a model crosses a red line, DeepSeek will evaluate its capabilities alongside potential users and deployment scenarios."
+    "summary": "To determine whether a model crosses a red line, DeepSeek will evaluate its capabilities alongside potential users and deployment scenarios.",
+    "aliases": []
   },
   {
     "id": "5c69e1ec276ba7a0",
@@ -1623,7 +1625,8 @@
     "article_url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
     "source": "BleepingComputer",
     "published": "2026-12-04",
-    "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]"
+    "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+    "aliases": []
   },
   {
     "id": "06b74a86aba0e4a4",
@@ -1632,7 +1635,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-118743",
     "source": "NIST NVD",
     "published": "2026-12-04",
-    "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network."
+    "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
+    "aliases": []
   },
   {
     "id": "98356b0beb3c783e",
@@ -1641,6 +1645,59 @@
     "article_url": "https://an.dywa.ng/ecc.html",
     "source": "an.dywa.ng",
     "published": "2026-12-04",
-    "summary": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statem"
+    "summary": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statem",
+    "aliases": []
+  },
+  {
+    "id": "3ccc371bffd4038a",
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "article_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "source": "The Hacker News",
+    "published": "2026-12-05",
+    "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but h"
+  },
+  {
+    "id": "2ea48ab7c00efcbb",
+    "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+    "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+    "article_url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+    "source": "ctvnews.ca",
+    "published": "2026-12-05",
+    "summary": "The primary target of the attack, which the government publicly disclosed on Monday, was an online trade portal called NEXCOL operated by Global Affairs Canada."
+  },
+  {
+    "id": "14cd02f578524014",
+    "title": "CVE-2026-136075: Missing Authorization vulnerability in Extend Themes Lead Generation Contact Widget & AI Chatbot: Chat Button, Phone Call, Telegram, Email – SiteLeads siteleads allows…",
+    "url": "https://github.com/advisories/GHSA-xpmh-4xfg-5r25",
+    "article_url": "https://github.com/advisories/GHSA-xpmh-4xfg-5r25",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-05",
+    "summary": "Missing Authorization vulnerability in Extend Themes Lead Generation Contact Widget & AI Chatbot: Chat Button, Phone Call, Telegram, Email – SiteLeads siteleads allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Lead Generation Contact Widget & AI Chatbot: Chat Button, Phone Call, Telegram, Email – SiteLeads: from n/a ",
+    "aliases": [
+      {
+        "title": "CVE-2026-136075: Missing Authorization vulnerability in Extend Themes Lead Generation Contact Widget & AI Chatbot: Chat Button, Phone Call, Telegram, Email – SiteLeads siteleads allows…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136075",
+        "source": "NIST NVD",
+        "published": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "2333ef045d853bb3",
+    "title": "Step Inside The 0day Machine - Hunting CVEs with LLMs",
+    "url": "https://blog.zsec.uk/hunting-cves-with-llms/",
+    "article_url": "https://blog.zsec.uk/hunting-cves-with-llms/",
+    "source": "ZephrSec",
+    "published": "2026-12-05",
+    "summary": "How I use LLMs, MCP servers and fuzzing to find CVEs in Go libraries and Ubiquiti hardware, from picking targets to proving bugs and patch diffing."
+  },
+  {
+    "id": "abbef73642c22532",
+    "title": "CVE-2026-116760: The The Plus Addons for Elementor – Mega Menu, Header Footer, Post Grid, AI Widgets & Templates plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116760",
+    "source": "NIST NVD",
+    "published": "2026-12-05",
+    "summary": "The The Plus Addons for Elementor – Mega Menu, Header Footer, Post Grid, AI Widgets & Templates plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'replytocom' parameter in all versions up to, and including, 6.6.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject "
   }
 ]
