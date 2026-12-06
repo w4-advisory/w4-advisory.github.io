@@ -1,5 +1,110 @@
 [
   {
+    "title": "FBI urges automated defenses against AI-powered cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "source": "BleepingComputer",
+    "origin": "news",
+    "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+    "published": "2026-12-06",
+    "published_at": "2026-12-06T17:23:14+00:00",
+    "date_source": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/#publisher-metadata",
+    "article_url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "id": "1f67c9141c736e31",
+    "added_on": "2026-12-06",
+    "image_fallback": "assets/news/f21af5a1e67a620acd658b09.svg",
+    "image": "assets/news/3415ff96f47888a8530cca5d.webp",
+    "image_kind": "publisher",
+    "image_origin": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg"
+  },
+  {
+    "title": "CVE-2026-136102: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Extend Themes Kubio AI Page Builder kubio allows Stored XSS.This…",
+    "url": "https://github.com/advisories/GHSA-j6j8-8vvq-xq29",
+    "source": "GitHub Security Advisories",
+    "origin": "advisory",
+    "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Extend Themes Kubio AI Page Builder kubio allows Stored XSS.This issue affects Kubio AI Page Builder: from n/a before 1.0.121.",
+    "published": "2026-12-06",
+    "published_at": "2026-12-06T12:09:34.663000+00:00",
+    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-136102#datePublished",
+    "id": "3f2b653bda253cfc",
+    "added_on": "2026-12-06",
+    "aliases": [
+      {
+        "title": "CVE-2026-136102: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Extend Themes Kubio AI Page Builder kubio allows Stored XSS.This…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136102",
+        "source": "NIST NVD",
+        "published": "2026-12-06"
+      }
+    ],
+    "article_url": "https://github.com/advisories/GHSA-j6j8-8vvq-xq29",
+    "image_fallback": "assets/news/87651d1cd481169761b4b9b4.svg",
+    "image": "assets/news/87651d1cd481169761b4b9b4.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-145652: Obot from 0.12.0 before 0.28.2 contains a URL template injection vulnerability that allows authenticated users to redirect remote MCP server connections by supplying…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145652",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "Obot from 0.12.0 before 0.28.2 contains a URL template injection vulnerability that allows authenticated users to redirect remote MCP server connections by supplying crafted template values. Attackers can inject URL syntax into host template variables to route connections to attacker-controlled hosts and capture admin-set static headers such as shared API ke",
+    "published": "2026-12-06",
+    "published_at": "2026-12-06T01:18:27.497000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-145652#published",
+    "id": "4624b8edf4fbab86",
+    "added_on": "2026-12-06",
+    "aliases": [
+      {
+        "title": "CVE-2026-145652: Obot from 0.12.0 before 0.28.2 contains a URL template injection vulnerability that allows authenticated users to redirect remote MCP server connections by supplying…",
+        "url": "https://github.com/advisories/GHSA-2rj5-q3xf-426f",
+        "source": "GitHub Security Advisories",
+        "published": "2026-12-06"
+      }
+    ],
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-145652",
+    "image_fallback": "assets/news/fbf6f355bb637f1c978054fa.svg",
+    "image": "assets/news/fbf6f355bb637f1c978054fa.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-145600: SiYuan before 3.8.12 contains an OAuth mix-up vulnerability in the MCP OAuth callback route that accepts state-valid authorization responses lacking the iss parameter…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145600",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "SiYuan before 3.8.12 contains an OAuth mix-up vulnerability in the MCP OAuth callback route that accepts state-valid authorization responses lacking the iss parameter despite metadata advertising issuer-response support. Malicious MCP operators can cross-wire authorization-server metadata so the honest issuer's code and PKCE verifier are sent to an attacker-",
+    "published": "2026-12-06",
+    "published_at": "2026-12-06T01:18:14.013000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-145600#published",
+    "id": "2dcb52f5519177f8",
+    "added_on": "2026-12-06",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-145600",
+    "image_fallback": "assets/news/5a84285fc4420db94be51eee.svg",
+    "image": "assets/news/5a84285fc4420db94be51eee.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-145653: Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP server is the user who started it, so the upstream token is stored for…",
+    "url": "https://github.com/advisories/GHSA-wjqr-c34h-cqxv",
+    "source": "GitHub Security Advisories",
+    "origin": "advisory",
+    "summary": "Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP server is the user who started it, so the upstream token is stored for the initiator. An authenticated attacker can start a sign-in and send the authorization link to a signed-in Obot user, then run MCP tool calls as the victim at the upstream service.",
+    "published": "2026-12-06",
+    "published_at": "2026-12-06T00:16:44.127000+00:00",
+    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-145653#datePublished",
+    "id": "7e617173b014b98e",
+    "added_on": "2026-12-06",
+    "aliases": [
+      {
+        "title": "CVE-2026-145653: Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP server is the user who started it, so the upstream token is stored for…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
+        "source": "NIST NVD",
+        "published": "2026-12-06"
+      }
+    ],
+    "article_url": "https://github.com/advisories/GHSA-wjqr-c34h-cqxv",
+    "image_fallback": "assets/news/28e27fa61e58e7874ff9b3df.svg",
+    "image": "assets/news/28e27fa61e58e7874ff9b3df.svg",
+    "image_kind": "headline"
+  },
+  {
     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
     "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
     "source": "The Hacker News",
@@ -89,7 +194,8 @@
     "added_on": "2026-12-05",
     "image_fallback": "assets/news/b7172569839419947ef68f80.svg",
     "image": "assets/news/b7172569839419947ef68f80.svg",
-    "image_kind": "headline"
+    "image_kind": "headline",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-116760"
   },
   {
     "title": "Claude still falls for old jailbreak exploits",
@@ -209,8 +315,10 @@
     "id": "e2e13c5a0a2a2eb0",
     "added_on": "2026-12-03",
     "image_fallback": "assets/news/23011f9ddde63f17ae1671a0.svg",
-    "image": "assets/news/23011f9ddde63f17ae1671a0.svg",
-    "image_kind": "headline"
+    "image": "assets/news/dc8432a133770ae9cf8693bf.webp",
+    "image_kind": "publisher",
+    "article_url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+    "image_origin": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt68257ec1bf17bf37/6b103fcae912e1cac138ae95/Ghana_currency-RODWORKS-Getty.jpg?disable=upscale&width=1200&height=630&fit=crop"
   },
   {
     "title": "Akeyless traces exposed credentials to the systems they put at risk",
@@ -1395,96 +1503,5 @@
     "image": "assets/news/1290f88d10de294151eb5796.webp",
     "image_kind": "publisher",
     "image_origin": "https://www.ms.now/wp-content/uploads/2026/11/261117-maggie-hassan-sen-senate-senator-dem-democrat-nh-new-hampshire-es.webp?w=1200&h=630&crop=1"
-  },
-  {
-    "title": "Inside the Codex sandbox",
-    "url": "https://openai.com/index/inside-the-codex-sandbox",
-    "source": "OpenAI",
-    "origin": "research",
-    "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T08:00:00+00:00",
-    "date_source": "https://openai.com/news/rss.xml#feed-published",
-    "id": "67952d9a918d2536",
-    "added_on": "2026-11-18",
-    "image_fallback": "assets/news/7eb375b80578b797bc70f469.svg",
-    "image": "assets/news/f593f1de1141a6cad57ba2bb.webp",
-    "image_kind": "publisher",
-    "article_url": "https://openai.com/index/inside-the-codex-sandbox/",
-    "image_origin": "https://images.ctfassets.net/kftzwdyauwt9/1PnylD7lJwgUw7jYNP8wLh/7fa5553001136f3982e8d4db44146de3/inside-the-codex-sandbox-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-    "title": "CVE-2026-104100: Teable is an AI spreadsheet for business. Prior to release.2026-07-21T11-27-40Z.2320, a registered user can supply path traversal sequences in the hash field accepted by…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104100",
-    "source": "NIST NVD",
-    "origin": "advisory",
-    "summary": "Teable is an AI spreadsheet for business. Prior to release.2026-07-21T11-27-40Z.2320, a registered user can supply path traversal sequences in the hash field accepted by POST /api/attachments/signature when the default local storage provider is in use. In apps/nestjs-backend/src/features/attachments/plugins/local.ts, LocalStorage.presigned uses the client-co",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T18:17:46.003000+00:00",
-    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-104100#published",
-    "id": "f7617ab92e0450ef",
-    "added_on": "2026-11-17",
-    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-104100",
-    "image_fallback": "assets/news/f4d38190a1a9f10c8b1d5dcc.svg",
-    "image": "assets/news/f4d38190a1a9f10c8b1d5dcc.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "Security for the agentic era, powered by Microsoft Perception",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
-    "source": "Microsoft Security",
-    "origin": "research",
-    "summary": "Read about updates to Microsoft Perception and the new Microsoft Security cyber stack to defend against threats, secure agents, and protect your digital estate.",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T18:14:00+00:00",
-    "date_source": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/#publisher-metadata",
-    "article_url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
-    "id": "4a0133d7d12e7b78",
-    "added_on": "2026-11-17",
-    "image_fallback": "assets/news/4bc4c4d3cd882f4dc60cbdc2.svg",
-    "image": "assets/news/31f0b41d907c7fdc8d624f63.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/11/Security-Ignite_link-prev.jpg"
-  },
-  {
-    "title": "CVE-2026-130595: SQLBot 1.10.0 through 1.10.3 fails to apply its PostgreSQL dangerous-function denylist because DS_SPECIFIC_DANGEROUS_FUNCTIONS uses 'postgresql' while lookups use the…",
-    "url": "https://github.com/advisories/GHSA-f9wg-44c5-frh4",
-    "source": "GitHub Security Advisories",
-    "origin": "advisory",
-    "summary": "SQLBot 1.10.0 through 1.10.3 fails to apply its PostgreSQL dangerous-function denylist because DS_SPECIFIC_DANGEROUS_FUNCTIONS uses 'postgresql' while lookups use the 'pg' type. Authenticated users can steer LLM-generated SQL past check_sql_read() using pg_read_file, pg_write_file, lo_import or lo_export to read or write files on the database host.",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T13:52:10.759000+00:00",
-    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-130595#datePublished",
-    "id": "1b31ab2b21025c36",
-    "added_on": "2026-11-17",
-    "aliases": [
-      {
-        "title": "CVE-2026-130595: SQLBot 1.10.0 through 1.10.3 fails to apply its PostgreSQL dangerous-function denylist because DS_SPECIFIC_DANGEROUS_FUNCTIONS uses 'postgresql' while lookups use the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130595",
-        "source": "NIST NVD",
-        "published": "2026-11-17"
-      }
-    ],
-    "article_url": "https://github.com/advisories/GHSA-f9wg-44c5-frh4",
-    "image_fallback": "assets/news/05adabd67a52975a875aa35d.svg",
-    "image": "assets/news/05adabd67a52975a875aa35d.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "Airlock Digital blocks unauthorized AI agent actions at the endpoint",
-    "url": "https://www.helpnetsecurity.com/2026/11/17/airlock-digital-agentic-control/",
-    "source": "Help Net Security",
-    "origin": "news",
-    "summary": "Airlock Digital has announced the availability of Agentic Control with the release of Airlock Digital v7.1. Agentic Control includes dedicated Agentic Steering capabilities for AI agents, allowing customers to extend their Deny by Default Application Control to this emerging technology. Airlock Digital evaluates an agent’s requested behavior at runtime to st",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T13:39:57+00:00",
-    "date_source": "https://www.helpnetsecurity.com/2026/11/17/airlock-digital-agentic-control/#publisher-metadata",
-    "article_url": "https://www.helpnetsecurity.com/2026/11/17/airlock-digital-agentic-control/",
-    "id": "5ba3af2dbb891e4c",
-    "added_on": "2026-11-17",
-    "image_fallback": "assets/news/4f0deb266589afe429526589.svg",
-    "image": "assets/news/1d42bd0c620ded285d2c829e.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp"
   }
 ]
