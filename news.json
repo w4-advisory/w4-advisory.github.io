@@ -1,5 +1,37 @@
 [
   {
+    "title": "CVE-2026-146692: A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.2. This impacts the function list_tasks of the file…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146692",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.2. This impacts the function list_tasks of the file packages/dbgpt-serve/src/dbgpt_serve/scheduled_task/api/endpoints.py of the component Scheduled Task Serve API. Executing a manipulation can lead to missing authentication. The attack may be launched remotely. The exploit has been publicly disc",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T00:18:29.703000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-146692#published",
+    "id": "c3c35da9ee985cab",
+    "added_on": "2026-12-08",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-146692",
+    "image_fallback": "assets/news/b9efeb61b2aa893bf190a93a.svg",
+    "image": "assets/news/b9efeb61b2aa893bf190a93a.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-146691: A vulnerability was found in eosphoros-ai DB-GPT up to 0.8.3. This affects the function table_simple_info of the file…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146691",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "A vulnerability was found in eosphoros-ai DB-GPT up to 0.8.3. This affects the function table_simple_info of the file packages/dbgpt-ext/src/dbgpt_ext/datasource/rdbms/conn_postgresql.py of the component RDBMS PostgreSQL Connector. Performing a manipulation results in information disclosure. The attack may be initiated remotely. The exploit has been made pub",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T00:18:29.427000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-146691#published",
+    "id": "7069267334ced82f",
+    "added_on": "2026-12-08",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-146691",
+    "image_fallback": "assets/news/8350e24ec1cd5c6f127b87a8.svg",
+    "image": "assets/news/8350e24ec1cd5c6f127b87a8.svg",
+    "image_kind": "headline"
+  },
+  {
     "title": "FBI urges automated defenses against AI-powered cyberattacks",
     "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
     "source": "BleepingComputer",
@@ -1468,40 +1500,5 @@
     "image_fallback": "assets/news/01d7d6b3f3b8eec2c213264e.svg",
     "image": "assets/news/01d7d6b3f3b8eec2c213264e.svg",
     "image_kind": "headline"
-  },
-  {
-    "title": "CVE-2026-111371: The SchemaEngine AI – AI Schema Markup, Reviews & Rich Snippets for SEO plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'content/excerpt (REST…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111371",
-    "source": "NIST NVD",
-    "origin": "advisory",
-    "summary": "The SchemaEngine AI – AI Schema Markup, Reviews & Rich Snippets for SEO plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'content/excerpt (REST wp/v2/posts) → stored in post_content/post_excerpt' parameter in all versions up to, and including, 3.1.3 due to insufficient input sanitization and output escaping. This makes it possible fo",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T12:17:01.763000+00:00",
-    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-111371#published",
-    "id": "ab31cbb369d5f38c",
-    "added_on": "2026-11-18",
-    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-111371",
-    "image_fallback": "assets/news/7cf6b2ed90f2fa993d3eba50.svg",
-    "image": "assets/news/7cf6b2ed90f2fa993d3eba50.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "Government regulators asked AI bots to plan a terrorist attack.The chatbots did.",
-    "url": "https://www.ms.now/news/government-regulators-ai-chatbots-terrorist-attacks",
-    "source": "ms.now",
-    "origin": "hn",
-    "summary": "Sen. Maggie Hassan, D-N.H., wants stricter safety rules after a watchdog report detailed chatbot suggestions for explosives and electrical substation attacks.",
-    "hn_score": 3,
-    "discussion_url": "https://news.ycombinator.com/item?id=50546043",
-    "article_url": "https://www.ms.now/news/government-regulators-ai-chatbots-terrorist-attacks",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T10:00:00+00:00",
-    "date_source": "https://www.ms.now/news/government-regulators-ai-chatbots-terrorist-attacks#publisher-metadata",
-    "id": "9e4ea33661455010",
-    "added_on": "2026-11-18",
-    "image_fallback": "assets/news/ffa728f8be1c68c0b9453b09.svg",
-    "image": "assets/news/1290f88d10de294151eb5796.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://www.ms.now/wp-content/uploads/2026/11/261117-maggie-hassan-sen-senate-senator-dem-democrat-nh-new-hampshire-es.webp?w=1200&h=630&crop=1"
   }
 ]
