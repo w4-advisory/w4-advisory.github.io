@@ -1784,7 +1784,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-146692",
     "source": "NIST NVD",
     "published": "2026-12-08",
-    "summary": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.2. This impacts the function list_tasks of the file packages/dbgpt-serve/src/dbgpt_serve/scheduled_task/api/endpoints.py of the component Scheduled Task Serve API. Executing a manipulation can lead to missing authentication. The attack may be launched remotely. The exploit has been publicly disc"
+    "summary": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.2. This impacts the function list_tasks of the file packages/dbgpt-serve/src/dbgpt_serve/scheduled_task/api/endpoints.py of the component Scheduled Task Serve API. Executing a manipulation can lead to missing authentication. The attack may be launched remotely. The exploit has been publicly disc",
+    "aliases": []
   },
   {
     "id": "7069267334ced82f",
@@ -1793,6 +1794,42 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-146691",
     "source": "NIST NVD",
     "published": "2026-12-08",
-    "summary": "A vulnerability was found in eosphoros-ai DB-GPT up to 0.8.3. This affects the function table_simple_info of the file packages/dbgpt-ext/src/dbgpt_ext/datasource/rdbms/conn_postgresql.py of the component RDBMS PostgreSQL Connector. Performing a manipulation results in information disclosure. The attack may be initiated remotely. The exploit has been made pub"
+    "summary": "A vulnerability was found in eosphoros-ai DB-GPT up to 0.8.3. This affects the function table_simple_info of the file packages/dbgpt-ext/src/dbgpt_ext/datasource/rdbms/conn_postgresql.py of the component RDBMS PostgreSQL Connector. Performing a manipulation results in information disclosure. The attack may be initiated remotely. The exploit has been made pub",
+    "aliases": []
+  },
+  {
+    "id": "f16b379154428856",
+    "title": "CVE-2026-147354: A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. Affected by this vulnerability is the function get_user_from_headers of the file…",
+    "url": "https://github.com/advisories/GHSA-935j-fqvx-rfv9",
+    "article_url": "https://github.com/advisories/GHSA-935j-fqvx-rfv9",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-08",
+    "summary": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. Affected by this vulnerability is the function get_user_from_headers of the file packages/dbgpt-serve/src/dbgpt_serve/utils/auth.py of the component Agent API. This manipulation of the argument user-id causes improper authentication. It is possible to initiate the attack remotely. The exploit",
+    "aliases": [
+      {
+        "title": "CVE-2026-147354: A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. Affected by this vulnerability is the function get_user_from_headers of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147354",
+        "source": "NIST NVD",
+        "published": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "ed1489c8631c87b3",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "article_url": "https://openai.com/index/vulnerability-response-with-ai/",
+    "source": "OpenAI",
+    "published": "2026-12-08",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+  },
+  {
+    "id": "c44ace6f38ffa4b3",
+    "title": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
+    "url": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways",
+    "article_url": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways",
+    "source": "Wiz Research",
+    "published": "2026-12-08",
+    "summary": "New empirical telemetry from Wiz Research shows how AI has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks."
   }
 ]

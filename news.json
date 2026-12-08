@@ -1,5 +1,63 @@
 [
   {
+    "title": "CVE-2026-147354: A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. Affected by this vulnerability is the function get_user_from_headers of the file…",
+    "url": "https://github.com/advisories/GHSA-935j-fqvx-rfv9",
+    "source": "GitHub Security Advisories",
+    "origin": "advisory",
+    "summary": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. Affected by this vulnerability is the function get_user_from_headers of the file packages/dbgpt-serve/src/dbgpt_serve/utils/auth.py of the component Agent API. This manipulation of the argument user-id causes improper authentication. It is possible to initiate the attack remotely. The exploit",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T19:45:22.331000+00:00",
+    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-147354#datePublished",
+    "id": "f16b379154428856",
+    "added_on": "2026-12-08",
+    "aliases": [
+      {
+        "title": "CVE-2026-147354: A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. Affected by this vulnerability is the function get_user_from_headers of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147354",
+        "source": "NIST NVD",
+        "published": "2026-12-08"
+      }
+    ],
+    "article_url": "https://github.com/advisories/GHSA-935j-fqvx-rfv9",
+    "image_fallback": "assets/news/22c48aad0b17b13f12ee45f0.svg",
+    "image": "assets/news/22c48aad0b17b13f12ee45f0.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "source": "OpenAI",
+    "origin": "research",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T18:00:00+00:00",
+    "date_source": "https://openai.com/news/rss.xml#feed-published",
+    "article_url": "https://openai.com/index/vulnerability-response-with-ai/",
+    "id": "ed1489c8631c87b3",
+    "added_on": "2026-12-08",
+    "image_fallback": "assets/news/d7e362d085b650bea353d929.svg",
+    "image": "assets/news/e17fc4776dc73e6f43bcd193.webp",
+    "image_kind": "publisher",
+    "image_origin": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+    "title": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
+    "url": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways",
+    "source": "Wiz Research",
+    "origin": "research",
+    "summary": "New empirical telemetry from Wiz Research shows how AI has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks.",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T14:30:03+00:00",
+    "date_source": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways#publisher-metadata",
+    "article_url": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways",
+    "id": "c44ace6f38ffa4b3",
+    "added_on": "2026-12-08",
+    "image_fallback": "assets/news/525efdb4c15000c01c1cf715.svg",
+    "image": "assets/news/a07402f871c7a3897ac7bbfd.webp",
+    "image_kind": "publisher",
+    "image_origin": "https://www.datocms-assets.com/75231/1796336468-group-1000004489.png?fm=webp"
+  },
+  {
     "title": "CVE-2026-146692: A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.2. This impacts the function list_tasks of the file…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146692",
     "source": "NIST NVD",
@@ -13,7 +71,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-146692",
     "image_fallback": "assets/news/b9efeb61b2aa893bf190a93a.svg",
     "image": "assets/news/b9efeb61b2aa893bf190a93a.svg",
-    "image_kind": "headline"
+    "image_kind": "headline",
+    "aliases": []
   },
   {
     "title": "CVE-2026-146691: A vulnerability was found in eosphoros-ai DB-GPT up to 0.8.3. This affects the function table_simple_info of the file…",
@@ -29,7 +88,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-146691",
     "image_fallback": "assets/news/8350e24ec1cd5c6f127b87a8.svg",
     "image": "assets/news/8350e24ec1cd5c6f127b87a8.svg",
-    "image_kind": "headline"
+    "image_kind": "headline",
+    "aliases": []
   },
   {
     "title": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -1439,66 +1499,6 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-133161",
     "image_fallback": "assets/news/81c7920e4c67f9e20ce810ae.svg",
     "image": "assets/news/81c7920e4c67f9e20ce810ae.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful LLMs More Vulnerable",
-    "url": "https://research.checkpoint.com/2026/30-years-of-gatekeeper-asymmetry-doom-the-paradox-that-makes-powerful-llms-more-vulnerable/",
-    "source": "Check Point Research",
-    "origin": "research",
-    "summary": "Abstract We give an exposition for a principle of gatekeeper asymmetry doom in information security, which states that “If the system vetting adversarial input has strictly less power than the system processing that input, without leveraging some hard problem, this will inevitably lead to doom.” We list a variety of examples where one can see […]",
-    "published": "2026-11-19",
-    "published_at": "2026-11-19T13:19:10+00:00",
-    "date_source": "https://research.checkpoint.com/2026/30-years-of-gatekeeper-asymmetry-doom-the-paradox-that-makes-powerful-llms-more-vulnerable/#publisher-metadata",
-    "article_url": "https://research.checkpoint.com/2026/30-years-of-gatekeeper-asymmetry-doom-the-paradox-that-makes-powerful-llms-more-vulnerable/",
-    "id": "8e7ee4d195afd33a",
-    "added_on": "2026-11-19",
-    "image_fallback": "assets/news/1da2a69f7c228b4d705e1fe5.svg",
-    "image": "assets/news/aaa05eec8d1d66fd1d27709b.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://research.checkpoint.com/wp-content/uploads/2026/11/splash_bottom_1059x529.png"
-  },
-  {
-    "title": "The AI Repo Man: Exploiting Agentic AI Debt Collection Platforms",
-    "url": "https://eaton-works.com/2026/11/18/credit-nirvana-hack/",
-    "source": "eaton-works.com",
-    "origin": "hn",
-    "summary": "CVE-2026-110474 & CVE-2026-110475: Vulnerabilities in Credit Nirvana platforms exposed millions of collections records and call recordings.",
-    "hn_score": 3,
-    "discussion_url": "https://news.ycombinator.com/item?id=50550691",
-    "article_url": "https://eaton-works.com/2026/11/18/credit-nirvana-hack/",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T18:39:27+00:00",
-    "date_source": "https://eaton-works.com/2026/11/18/credit-nirvana-hack/#publisher-metadata",
-    "id": "ca8240384a9854cc",
-    "added_on": "2026-11-18",
-    "image_fallback": "assets/news/2b1e05e9c52e76e8eebb8295.svg",
-    "image": "assets/news/bbf256fb94db15c09d29da9b.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://eaton-works.com/promo_gfx/the-ai-repo-man.png"
-  },
-  {
-    "title": "CVE-2026-18399: Mattermost versions 11.7.x <= 11.7.11, 11.10.x <= 11.10.2, 11.11.x <= 11.11.1 fail to enforce the configured GitLab group/namespace restriction on the permalink…",
-    "url": "https://github.com/advisories/GHSA-5476-r7mg-m5f3",
-    "source": "GitHub Security Advisories",
-    "origin": "advisory",
-    "summary": "Mattermost versions 11.7.x <= 11.7.11, 11.10.x <= 11.10.2, 11.11.x <= 11.11.1 fail to enforce the configured GitLab group/namespace restriction on the permalink code-preview feature and the {{get_projects}} MCP tool, which allows an authenticated user with a connected GitLab account to retrieve repository file content or project metadata from projects outsid",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T16:23:17.416000+00:00",
-    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-18399#datePublished",
-    "id": "e77e8a3cb282dd0d",
-    "added_on": "2026-11-18",
-    "aliases": [
-      {
-        "title": "CVE-2026-18399: Mattermost versions 11.7.x <= 11.7.11, 11.10.x <= 11.10.2, 11.11.x <= 11.11.1 fail to enforce the configured GitLab group/namespace restriction on the permalink…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18399",
-        "source": "NIST NVD",
-        "published": "2026-11-18"
-      }
-    ],
-    "article_url": "https://github.com/advisories/GHSA-5476-r7mg-m5f3",
-    "image_fallback": "assets/news/01d7d6b3f3b8eec2c213264e.svg",
-    "image": "assets/news/01d7d6b3f3b8eec2c213264e.svg",
     "image_kind": "headline"
   }
 ]
