@@ -1841,7 +1841,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-149044",
     "source": "NIST NVD",
     "published": "2026-12-10",
-    "summary": "A security flaw has been discovered in ckvv mcp-server-music up to 0.0.2. Affected by this issue is the function osascript of the file src/music.ts of the component play-music Tool. Performing a manipulation of the argument Name results in os command injection. The attack needs to be approached locally. The exploit has been released to the public and may be "
+    "summary": "A security flaw has been discovered in ckvv mcp-server-music up to 0.0.2. Affected by this issue is the function osascript of the file src/music.ts of the component play-music Tool. Performing a manipulation of the argument Name results in os command injection. The attack needs to be approached locally. The exploit has been released to the public and may be ",
+    "aliases": []
   },
   {
     "id": "ebfaf9a56389d5aa",
@@ -1850,7 +1851,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-149043",
     "source": "NIST NVD",
     "published": "2026-12-10",
-    "summary": "A vulnerability was determined in maoxiaoke mcp-media-processor up to 1.0.8. Affected is an unknown function of the file src/index.ts of the component Image Processing Tools. This manipulation of the argument outputFilename causes os command injection. It is possible to launch the attack on the local host. The exploit has been publicly disclosed and may be u"
+    "summary": "A vulnerability was determined in maoxiaoke mcp-media-processor up to 1.0.8. Affected is an unknown function of the file src/index.ts of the component Image Processing Tools. This manipulation of the argument outputFilename causes os command injection. It is possible to launch the attack on the local host. The exploit has been publicly disclosed and may be u",
+    "aliases": []
   },
   {
     "id": "01c8ac7912778f24",
@@ -1859,7 +1861,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-148962",
     "source": "NIST NVD",
     "published": "2026-12-10",
-    "summary": "Improper Neutralization of Input During Web Page Generation (\"Cross-site Scripting\") vulnerability in Drupal Augmentor AI allows Stored XSS. This issue affects Augmentor AI versions: from 0.0.0 to 1.1.5, from 1.2.0 to 1.2.4."
+    "summary": "Improper Neutralization of Input During Web Page Generation (\"Cross-site Scripting\") vulnerability in Drupal Augmentor AI allows Stored XSS. This issue affects Augmentor AI versions: from 0.0.0 to 1.1.5, from 1.2.0 to 1.2.4.",
+    "aliases": []
   },
   {
     "id": "b70f33dc3d54edee",
@@ -1868,6 +1871,59 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-148961",
     "source": "NIST NVD",
     "published": "2026-12-10",
-    "summary": "Incorrect Authorization vulnerability in Drupal Augmentor AI allows Forceful Browsing. This issue affects Augmentor AI versions: from 0.0.0 to 1.1.5, from 1.2.0 to 1.2.4."
+    "summary": "Incorrect Authorization vulnerability in Drupal Augmentor AI allows Forceful Browsing. This issue affects Augmentor AI versions: from 0.0.0 to 1.1.5, from 1.2.0 to 1.2.4.",
+    "aliases": []
+  },
+  {
+    "id": "78db4bd0b205cf2e",
+    "title": "CVE-2026-123885: Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application vulnerable to JMX-based remote code execution. It…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123885",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-123885",
+    "source": "NIST NVD",
+    "published": "2026-12-11",
+    "summary": "Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application vulnerable to JMX-based remote code execution. It affects the live information feature in all environments (Eclipse, VS Code, Theia, Cursor) except the recently introduced extension for Claude Code. Affected versions: - Spring Tools for Eclipse:",
+    "aliases": [
+      {
+        "title": "CVE-2026-123885: Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application vulnerable to JMX-based remote code execution. It…",
+        "url": "https://github.com/advisories/GHSA-xhwf-r9x7-m77f",
+        "source": "GitHub Security Advisories",
+        "published": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "902d65d21865d295",
+    "title": "CVE-2026-150030: Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the organization through the public API. The backend accepted…",
+    "url": "https://github.com/advisories/GHSA-3x8h-pggx-h5w3",
+    "article_url": "https://github.com/advisories/GHSA-3x8h-pggx-h5w3",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-11",
+    "summary": "Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the organization through the public API. The backend accepted such a token as long as it had not been revoked, and gave it administrator rights in the organization regardless of the role of the member who approved it. It did not check whether that memb",
+    "aliases": [
+      {
+        "title": "CVE-2026-150030: Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the organization through the public API. The backend accepted…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150030",
+        "source": "NIST NVD",
+        "published": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "9809b402d91fbfc7",
+    "title": "CVE-2026-149973: MaxKB 2.10.2 before 2.10.9 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server fetch arbitrary URLs through the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149973",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-149973",
+    "source": "NIST NVD",
+    "published": "2026-12-11",
+    "summary": "MaxKB 2.10.2 before 2.10.9 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server fetch arbitrary URLs through the Gemini image-to-video model. Attackers can send an image_list item URL to a public chat whose image-to-video node uses it as first_frame_url, making the server send GET requests to internal "
+  },
+  {
+    "id": "9ce0f777b1c285fe",
+    "title": "CVE-2026-149964: GPT-Load 2.0.0-beta.1 before 2.0.0-rc.64 contains an authorization bypass vulnerability in its OpenAI Responses gateway that skips response ownership checks on…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149964",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-149964",
+    "source": "NIST NVD",
+    "published": "2026-12-11",
+    "summary": "GPT-Load 2.0.0-beta.1 before 2.0.0-rc.64 contains an authorization bypass vulnerability in its OpenAI Responses gateway that skips response ownership checks on /v1/responses/{id} resource paths. Attackers holding a valid AccessKey sharing an upstream credential can send GET, DELETE, or cancel requests with another key's response ID to read or remove private "
   }
 ]

@@ -1,5 +1,85 @@
 [
   {
+    "title": "CVE-2026-123885: Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application vulnerable to JMX-based remote code execution. It…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123885",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application vulnerable to JMX-based remote code execution. It affects the live information feature in all environments (Eclipse, VS Code, Theia, Cursor) except the recently introduced extension for Claude Code. Affected versions: - Spring Tools for Eclipse:",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T03:20:20.773000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-123885#published",
+    "id": "78db4bd0b205cf2e",
+    "added_on": "2026-12-11",
+    "aliases": [
+      {
+        "title": "CVE-2026-123885: Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application vulnerable to JMX-based remote code execution. It…",
+        "url": "https://github.com/advisories/GHSA-xhwf-r9x7-m77f",
+        "source": "GitHub Security Advisories",
+        "published": "2026-12-11"
+      }
+    ],
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-123885",
+    "image_fallback": "assets/news/e8bfad33f3711b2956b1ae63.svg",
+    "image": "assets/news/e8bfad33f3711b2956b1ae63.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-150030: Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the organization through the public API. The backend accepted…",
+    "url": "https://github.com/advisories/GHSA-3x8h-pggx-h5w3",
+    "source": "GitHub Security Advisories",
+    "origin": "advisory",
+    "summary": "Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the organization through the public API. The backend accepted such a token as long as it had not been revoked, and gave it administrator rights in the organization regardless of the role of the member who approved it. It did not check whether that memb",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T01:44:11.542000+00:00",
+    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-150030#datePublished",
+    "id": "902d65d21865d295",
+    "added_on": "2026-12-11",
+    "aliases": [
+      {
+        "title": "CVE-2026-150030: Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the organization through the public API. The backend accepted…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150030",
+        "source": "NIST NVD",
+        "published": "2026-12-11"
+      }
+    ],
+    "article_url": "https://github.com/advisories/GHSA-3x8h-pggx-h5w3",
+    "image_fallback": "assets/news/7289b446413a5c69fcf01e88.svg",
+    "image": "assets/news/7289b446413a5c69fcf01e88.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-149973: MaxKB 2.10.2 before 2.10.9 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server fetch arbitrary URLs through the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149973",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "MaxKB 2.10.2 before 2.10.9 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server fetch arbitrary URLs through the Gemini image-to-video model. Attackers can send an image_list item URL to a public chat whose image-to-video node uses it as first_frame_url, making the server send GET requests to internal ",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T00:17:18.430000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-149973#published",
+    "id": "9809b402d91fbfc7",
+    "added_on": "2026-12-11",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-149973",
+    "image_fallback": "assets/news/b608d362fa6a6afbecd21dc4.svg",
+    "image": "assets/news/b608d362fa6a6afbecd21dc4.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-149964: GPT-Load 2.0.0-beta.1 before 2.0.0-rc.64 contains an authorization bypass vulnerability in its OpenAI Responses gateway that skips response ownership checks on…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149964",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "GPT-Load 2.0.0-beta.1 before 2.0.0-rc.64 contains an authorization bypass vulnerability in its OpenAI Responses gateway that skips response ownership checks on /v1/responses/{id} resource paths. Attackers holding a valid AccessKey sharing an upstream credential can send GET, DELETE, or cancel requests with another key's response ID to read or remove private ",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T00:17:16.797000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-149964#published",
+    "id": "9ce0f777b1c285fe",
+    "added_on": "2026-12-11",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-149964",
+    "image_fallback": "assets/news/b0953a006954f8e84b173e38.svg",
+    "image": "assets/news/b0953a006954f8e84b173e38.svg",
+    "image_kind": "headline"
+  },
+  {
     "title": "CVE-2026-149044: A security flaw has been discovered in ckvv mcp-server-music up to 0.0.2. Affected by this issue is the function osascript of the file src/music.ts of the component…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149044",
     "source": "NIST NVD",
@@ -1425,79 +1505,5 @@
     "image": "assets/news/9be43cb2c72849e757629ca2.webp",
     "image_kind": "publisher",
     "image_origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEIG6Wgi3wGQXrsdGKEf4ORPFjHVGpRkoSUPraOJfKhGmB0vYFojLq2mCuOP3a71_XpNZusvn45ZDa1J3a7eQ0WE3XJY0FGunHVWB1yHBluJT5vSDCmzkhaFGiHjeKbnoah6noyZ3mNInS-mjJK1Gfcf7jT3A60ZYR_eknSgt_sEa6MNGM-DA5-aLXMbZ5/s1600/medical-ai.jpg"
-  },
-  {
-    "title": "Hackers use autonomous AI tool Cairn to find zero-day, take over server",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/",
-    "source": "BleepingComputer",
-    "origin": "news",
-    "summary": "Threat actors used the open-source AI penetration-testing framework Cairn to find a previously unknown vulnerability in a medical imaging application. [...]",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T17:30:00+00:00",
-    "date_source": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/#publisher-metadata",
-    "article_url": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/",
-    "id": "bc516efccac66cbe",
-    "added_on": "2026-11-20",
-    "image_fallback": "assets/news/5ea2a845142f7cb8ac35cb67.svg",
-    "image": "assets/news/a74add1007e116ce756bd761.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://www.bleepstatic.com/content/hl-images/2022/05/12/evil-hacker-ai.jpg"
-  },
-  {
-    "title": "CVE-2026-129017: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Gemini Labs Site Reviews site-reviews allows Stored XSS.This issue…",
-    "url": "https://github.com/advisories/GHSA-ph32-9qcf-4xx8",
-    "source": "GitHub Security Advisories",
-    "origin": "advisory",
-    "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Gemini Labs Site Reviews site-reviews allows Stored XSS.This issue affects Site Reviews: from n/a through 8.3.7.",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T14:00:13.024000+00:00",
-    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-129017#datePublished",
-    "id": "6f6e6d1277de1a48",
-    "added_on": "2026-11-20",
-    "aliases": [
-      {
-        "title": "CVE-2026-129017: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Gemini Labs Site Reviews site-reviews allows Stored XSS.This issue…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129017",
-        "source": "NIST NVD",
-        "published": "2026-11-20"
-      }
-    ],
-    "article_url": "https://github.com/advisories/GHSA-ph32-9qcf-4xx8",
-    "image_fallback": "assets/news/34e705ee2f3050baada812af.svg",
-    "image": "assets/news/34e705ee2f3050baada812af.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "European Commission Confirms AI-Assisted Cyberattack Disrupted Services",
-    "url": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
-    "source": "SecurityWeek",
-    "origin": "news",
-    "summary": "The Commission took certain services offline to contain the incident, but it has no evidence of a data breach.",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T10:51:42+00:00",
-    "date_source": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/#publisher-metadata",
-    "article_url": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
-    "id": "dcff8ee3027c7cb3",
-    "added_on": "2026-11-20",
-    "image_fallback": "assets/news/d2818d6fd0fb577a0287959b.svg",
-    "image": "assets/news/92309d806cd534ce25a4ffbd.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://www.securityweek.com/wp-content/uploads/2026/06/EU-Europe-European-Union-.jpeg"
-  },
-  {
-    "title": "CVE-2026-126715: The Xagio SEO & AEO – AI SEO for Google Rankings & AI Visibility plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'title' parameter in all…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126715",
-    "source": "NIST NVD",
-    "origin": "advisory",
-    "summary": "The Xagio SEO & AEO – AI SEO for Google Rankings & AI Visibility plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'title' parameter in all versions up to, and including, 7.1.0.51 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to ",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T08:18:27.023000+00:00",
-    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-126715#published",
-    "id": "12b22c82844628eb",
-    "added_on": "2026-11-20",
-    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-126715",
-    "image_fallback": "assets/news/d92def5ef420ecc999a392d7.svg",
-    "image": "assets/news/d92def5ef420ecc999a392d7.svg",
-    "image_kind": "headline"
   }
 ]
