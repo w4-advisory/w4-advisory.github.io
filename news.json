@@ -1,5 +1,54 @@
 [
   {
+    "title": "CVE-2026-149596: The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to generic SQL Injection via the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149596",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to generic SQL Injection via the 'query_args[parent_post_type][]' parameter in all versions up to, and including, 8.2.4 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing",
+    "published": "2026-12-12",
+    "published_at": "2026-12-12T04:17:29.880000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-149596#published",
+    "id": "bca33121bbf1de94",
+    "added_on": "2026-12-12",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-149596",
+    "image_fallback": "assets/news/f06f95c5227e4d437df8d3b4.svg",
+    "image": "assets/news/f06f95c5227e4d437df8d3b4.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+    "source": "Microsoft Security",
+    "origin": "research",
+    "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention.",
+    "published": "2026-12-12",
+    "published_at": "2026-12-12T03:20:24+00:00",
+    "date_source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/#publisher-metadata",
+    "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+    "id": "ee1a4887f1e2e729",
+    "added_on": "2026-12-12",
+    "image_fallback": "assets/news/dd92a623816597290033639c.svg",
+    "image": "assets/news/1da6e32eb42a764d424a4eec.webp",
+    "image_kind": "publisher",
+    "image_origin": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/MS_Actional-Insights_Vulnerabilities-exploitation.jpg"
+  },
+  {
+    "title": "CVE-2026-150496: Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150496",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a privileged agentic controller identity. If the external controller accepts tenant resources without proper authorization, these inputs could ex",
+    "published": "2026-12-12",
+    "published_at": "2026-12-12T00:17:54.110000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-150496#published",
+    "id": "b104b95c74388535",
+    "added_on": "2026-12-12",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-150496",
+    "image_fallback": "assets/news/b073e0ee1d01cd5efaec0df5.svg",
+    "image": "assets/news/b073e0ee1d01cd5efaec0df5.svg",
+    "image_kind": "headline"
+  },
+  {
     "title": "CVE-2026-123885: Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application vulnerable to JMX-based remote code execution. It…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123885",
     "source": "NIST NVD",
@@ -1447,63 +1496,5 @@
     "image_fallback": "assets/news/e75e7bfaa32e8d2ad8fb4ba6.svg",
     "image": "assets/news/e75e7bfaa32e8d2ad8fb4ba6.svg",
     "image_kind": "headline"
-  },
-  {
-    "title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-    "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-    "source": "SecurityWeek",
-    "origin": "news",
-    "summary": "A threat actor used autonomous Cairn AI agents to discover and exploit a critical MONAI Label vulnerability.",
-    "published": "2026-11-21",
-    "published_at": "2026-11-21T12:08:50+00:00",
-    "date_source": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/#publisher-metadata",
-    "article_url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-    "id": "53abcb6f4704464b",
-    "added_on": "2026-11-21",
-    "image_fallback": "assets/news/d60304a3761516d85f9fa138.svg",
-    "image": "assets/news/56ec1a5f70fb431eb4509543.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://www.securityweek.com/wp-content/uploads/2026/04/Artificial-Intelligence-vs-AI.jpeg"
-  },
-  {
-    "title": "CVE-2026-120736: The AutomatorWP – No-Code Workflow Automation, Integration & Webhooks Plugin, now with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the…",
-    "url": "https://github.com/advisories/GHSA-gmx2-68g8-gp7w",
-    "source": "GitHub Security Advisories",
-    "origin": "advisory",
-    "summary": "The AutomatorWP – No-Code Workflow Automation, Integration & Webhooks Plugin, now with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'your-message (any CF7 form field used in a form_field: tag)' parameter in all versions up to, and including, 6.0.9 due to insufficient input sanitization and output escaping. This makes it possib",
-    "published": "2026-11-21",
-    "published_at": "2026-11-21T11:30:54.935000+00:00",
-    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-120736#datePublished",
-    "id": "b32549b29312c302",
-    "added_on": "2026-11-21",
-    "aliases": [
-      {
-        "title": "CVE-2026-120736: The AutomatorWP – No-Code Workflow Automation, Integration & Webhooks Plugin, now with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120736",
-        "source": "NIST NVD",
-        "published": "2026-11-21"
-      }
-    ],
-    "article_url": "https://github.com/advisories/GHSA-gmx2-68g8-gp7w",
-    "image_fallback": "assets/news/f6325930e37d0f5bf60a88f2.svg",
-    "image": "assets/news/f6325930e37d0f5bf60a88f2.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-    "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-    "source": "The Hacker News",
-    "origin": "news",
-    "summary": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account to write files outside the server's storage folder, and it affects MONAI Label 0.8",
-    "published": "2026-11-21",
-    "published_at": "2026-11-21T11:03:00+00:00",
-    "date_source": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html#publisher-metadata",
-    "article_url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-    "id": "31de93106fde76af",
-    "added_on": "2026-11-21",
-    "image_fallback": "assets/news/3f1e03dc09c854019dcefa12.svg",
-    "image": "assets/news/9be43cb2c72849e757629ca2.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEIG6Wgi3wGQXrsdGKEf4ORPFjHVGpRkoSUPraOJfKhGmB0vYFojLq2mCuOP3a71_XpNZusvn45ZDa1J3a7eQ0WE3XJY0FGunHVWB1yHBluJT5vSDCmzkhaFGiHjeKbnoah6noyZ3mNInS-mjJK1Gfcf7jT3A60ZYR_eknSgt_sEa6MNGM-DA5-aLXMbZ5/s1600/medical-ai.jpg"
   }
 ]
