@@ -1,5 +1,21 @@
 [
   {
+    "title": "CVE-2026-150777: A vulnerability was found in shy3130 tick-stock-panel up to 0.3.7. Affected by this issue is the function AIStrategyGenerator._validate_safety of the file…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150777",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "A vulnerability was found in shy3130 tick-stock-panel up to 0.3.7. Affected by this issue is the function AIStrategyGenerator._validate_safety of the file backend/app/strategy/ai_generator.py of the component AI Strategy Module. The manipulation results in code injection. The attack may be performed from remote. The exploit has been made public and could be ",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T01:17:43.977000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-150777#published",
+    "id": "c17194b806f82039",
+    "added_on": "2026-12-14",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-150777",
+    "image_fallback": "assets/news/1e65289d3c815831e119dd98.svg",
+    "image": "assets/news/1e65289d3c815831e119dd98.svg",
+    "image_kind": "headline"
+  },
+  {
     "title": "CVE-2026-149596: The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to generic SQL Injection via the…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149596",
     "source": "NIST NVD",
@@ -1471,30 +1487,6 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-126705",
     "image_fallback": "assets/news/43a43923580b88f0fc4f0891.svg",
     "image": "assets/news/43a43923580b88f0fc4f0891.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "CVE-2026-124248: The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124248",
-    "source": "NIST NVD",
-    "origin": "advisory",
-    "summary": "The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.34.17 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject ar",
-    "published": "2026-11-21",
-    "published_at": "2026-11-21T12:16:41.103000+00:00",
-    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-124248#published",
-    "id": "d606a451061f10cf",
-    "added_on": "2026-11-21",
-    "aliases": [
-      {
-        "title": "CVE-2026-124248: The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the…",
-        "url": "https://github.com/advisories/GHSA-frr8-g5pp-w35q",
-        "source": "GitHub Security Advisories",
-        "published": "2026-11-21"
-      }
-    ],
-    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-124248",
-    "image_fallback": "assets/news/e75e7bfaa32e8d2ad8fb4ba6.svg",
-    "image": "assets/news/e75e7bfaa32e8d2ad8fb4ba6.svg",
     "image_kind": "headline"
   }
 ]

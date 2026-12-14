@@ -1957,5 +1957,14 @@
     "published": "2026-12-12",
     "summary": "Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a privileged agentic controller identity. If the external controller accepts tenant resources without proper authorization, these inputs could ex",
     "aliases": []
+  },
+  {
+    "id": "c17194b806f82039",
+    "title": "CVE-2026-150777: A vulnerability was found in shy3130 tick-stock-panel up to 0.3.7. Affected by this issue is the function AIStrategyGenerator._validate_safety of the file…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150777",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-150777",
+    "source": "NIST NVD",
+    "published": "2026-12-14",
+    "summary": "A vulnerability was found in shy3130 tick-stock-panel up to 0.3.7. Affected by this issue is the function AIStrategyGenerator._validate_safety of the file backend/app/strategy/ai_generator.py of the component AI Strategy Module. The manipulation results in code injection. The attack may be performed from remote. The exploit has been made public and could be "
   }
 ]
