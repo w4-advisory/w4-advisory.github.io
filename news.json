@@ -1,5 +1,41 @@
 [
   {
+    "title": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",
+    "url": "https://www.wiz.io/blog/break-the-identity-chain",
+    "source": "Wiz Research",
+    "origin": "research",
+    "summary": "Attackers use each credential they steal to get the next one, moving between people, service accounts, and AI agents, and AI is making that faster. Wiz shows teams where those identity paths lead so they can close them before an attacker does, and catch the ones already in use.",
+    "published": "2026-12-16",
+    "published_at": "2026-12-16T13:00:00+00:00",
+    "date_source": "https://www.wiz.io/blog/break-the-identity-chain#publisher-metadata",
+    "article_url": "https://www.wiz.io/blog/break-the-identity-chain",
+    "id": "827e4fbf945e0dfc",
+    "added_on": "2026-12-16",
+    "image_fallback": "assets/news/2b64c27739b47b58e65eb158.svg",
+    "image": "assets/news/47fe342af5b7d603038f8ff4.webp",
+    "image_kind": "publisher",
+    "image_origin": "https://www.datocms-assets.com/75231/1796841903-1706796008-blog-cover-2x.webp?fm=webp"
+  },
+  {
+    "title": "AI is opening a new frontier of exploitation in the Global South",
+    "url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south",
+    "source": "aljazeera.com",
+    "origin": "hn",
+    "summary": "Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations.",
+    "hn_score": 4,
+    "discussion_url": "https://news.ycombinator.com/item?id=50923160",
+    "article_url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south",
+    "published": "2026-12-16",
+    "published_at": "2026-12-16T07:32:30+00:00",
+    "date_source": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south#publisher-metadata",
+    "id": "7dec569f82f5bfa5",
+    "added_on": "2026-12-16",
+    "image_fallback": "assets/news/8bf0d7428f476bfa1ab70b29.svg",
+    "image": "assets/news/f07ff808ada679f94063e08e.webp",
+    "image_kind": "publisher",
+    "image_origin": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b223de955-1797406185.jpg?resize=1920%2C1440"
+  },
+  {
     "title": "CVE-2026-153062: A vulnerability has been found in 0x4m4 hexstrike-ai up to d689933ff579d839c676c82b231f8e98326c5f04. This issue affects the function _in_scope of the file…",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153062",
     "source": "NIST NVD",
@@ -13,7 +49,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-153062",
     "image_fallback": "assets/news/2b11c86f8fe9a23a5372d933.svg",
     "image": "assets/news/2b11c86f8fe9a23a5372d933.svg",
-    "image_kind": "headline"
+    "image_kind": "headline",
+    "aliases": []
   },
   {
     "title": "CVE-2026-142484: The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the…",
@@ -56,7 +93,8 @@
     "image_fallback": "assets/news/65808d06677155cff37bb3cb.svg",
     "image": "assets/news/2f5d4b8b01d3c77a63d2348c.webp",
     "image_kind": "publisher",
-    "image_origin": "https://www.chicagobusiness.com/resizer/v2/AXTNOMTGE5BMBH4K2AZBSLET5U.jpg?auth=e7f3705077b4ab0379b47da1b4bbeaab006ffb1623de71a09e05969aaa5eb4a8&width=1200"
+    "image_origin": "https://www.chicagobusiness.com/resizer/v2/AXTNOMTGE5BMBH4K2AZBSLET5U.jpg?auth=e7f3705077b4ab0379b47da1b4bbeaab006ffb1623de71a09e05969aaa5eb4a8&width=1200",
+    "aliases": []
   },
   {
     "title": "The critical need to update open-source security defenses",
@@ -1473,46 +1511,5 @@
     "image_fallback": "assets/news/3fa26ace8e4d756902234333.svg",
     "image": "assets/news/3fa26ace8e4d756902234333.svg",
     "image_kind": "headline"
-  },
-  {
-    "title": "CVE-2026-115291: Missing authorization in Kibana Security AI Assistant conversation deletion can allow an authenticated user with access to the assistant to delete other users'…",
-    "url": "https://github.com/advisories/GHSA-f3xm-6mwj-pg95",
-    "source": "GitHub Security Advisories",
-    "origin": "advisory",
-    "summary": "Missing authorization in Kibana Security AI Assistant conversation deletion can allow an authenticated user with access to the assistant to delete other users' conversations in the same space. The delete-all operation can issue a query without an ownership filter using the assistant's internal Elasticsearch client. A user can consequently delete conversation",
-    "published": "2026-11-23",
-    "published_at": "2026-11-23T21:08:46.258000+00:00",
-    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-115291#datePublished",
-    "id": "95e88af1ec00021e",
-    "added_on": "2026-11-23",
-    "aliases": [
-      {
-        "title": "CVE-2026-115291: Missing authorization in Kibana Security AI Assistant conversation deletion can allow an authenticated user with access to the assistant to delete other users'…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115291",
-        "source": "NIST NVD",
-        "published": "2026-11-23"
-      }
-    ],
-    "article_url": "https://github.com/advisories/GHSA-f3xm-6mwj-pg95",
-    "image_fallback": "assets/news/212890a3a728c4563a6e8481.svg",
-    "image": "assets/news/212890a3a728c4563a6e8481.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "OpenRouter drops AI providers over leaked prompts and secrets",
-    "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
-    "source": "BleepingComputer",
-    "origin": "news",
-    "summary": "OpenRouter removed three AI providers from its platform after discovering that they had violated their stated data-handling policies and exposed sensitive data. [...]",
-    "published": "2026-11-23",
-    "published_at": "2026-11-23T20:00:20+00:00",
-    "date_source": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/#publisher-metadata",
-    "article_url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
-    "id": "6af5f3ecf997dc2b",
-    "added_on": "2026-11-23",
-    "image_fallback": "assets/news/97d7b30cde307de8a730e0fc.svg",
-    "image": "assets/news/ef0ea84b8852b7b191d5c928.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://www.bleepstatic.com/content/hl-images/2026/06/29/DataLeak.jpg"
   }
 ]

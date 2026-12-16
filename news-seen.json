@@ -2046,7 +2046,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-153062",
     "source": "NIST NVD",
     "published": "2026-12-16",
-    "summary": "A vulnerability has been found in 0x4m4 hexstrike-ai up to d689933ff579d839c676c82b231f8e98326c5f04. This issue affects the function _in_scope of the file hexstrike_server.py of the component HTTP Testing Framework. Such manipulation leads to incorrect authorization. The attack can be launched remotely. The exploit has been disclosed to the public and may be"
+    "summary": "A vulnerability has been found in 0x4m4 hexstrike-ai up to d689933ff579d839c676c82b231f8e98326c5f04. This issue affects the function _in_scope of the file hexstrike_server.py of the component HTTP Testing Framework. Such manipulation leads to incorrect authorization. The attack can be launched remotely. The exploit has been disclosed to the public and may be",
+    "aliases": []
   },
   {
     "id": "106c4a44314257a5",
@@ -2072,6 +2073,25 @@
     "article_url": "https://www.chicagobusiness.com/insurance/ccb-allstate-ai-cyberattack-technology-outage-20261215/",
     "source": "chicagobusiness.com",
     "published": "2026-12-16",
-    "summary": "The outage last month left customers unable to file claims for more than a week."
+    "summary": "The outage last month left customers unable to file claims for more than a week.",
+    "aliases": []
+  },
+  {
+    "id": "827e4fbf945e0dfc",
+    "title": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",
+    "url": "https://www.wiz.io/blog/break-the-identity-chain",
+    "article_url": "https://www.wiz.io/blog/break-the-identity-chain",
+    "source": "Wiz Research",
+    "published": "2026-12-16",
+    "summary": "Attackers use each credential they steal to get the next one, moving between people, service accounts, and AI agents, and AI is making that faster. Wiz shows teams where those identity paths lead so they can close them before an attacker does, and catch the ones already in use."
+  },
+  {
+    "id": "7dec569f82f5bfa5",
+    "title": "AI is opening a new frontier of exploitation in the Global South",
+    "url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south",
+    "article_url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south",
+    "source": "aljazeera.com",
+    "published": "2026-12-16",
+    "summary": "Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations."
   }
 ]
