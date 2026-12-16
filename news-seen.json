@@ -1975,7 +1975,8 @@
     "article_url": "https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/",
     "source": "Help Net Security",
     "published": "2026-12-15",
-    "summary": "Today, nearly 85% of all enterprise software is open source, and that also means most software risk lies outside any single organization’s direct control. For years, expert-level skill and weeks of focused effort were needed to find a serious vulnerability in a project widely using open-source. Now today, AI technology scans open-source projects and can disc"
+    "summary": "Today, nearly 85% of all enterprise software is open source, and that also means most software risk lies outside any single organization’s direct control. For years, expert-level skill and weeks of focused effort were needed to find a serious vulnerability in a project widely using open-source. Now today, AI technology scans open-source projects and can disc",
+    "aliases": []
   },
   {
     "id": "23a1c0ad07b719bc",
@@ -2018,7 +2019,8 @@
     "article_url": "https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/",
     "source": "Help Net Security",
     "published": "2026-12-15",
-    "summary": "Nearly a third of cybersecurity professionals expect budget cuts and restrictions on hiring, promotions and pay raises over the next 12 months, according to ISC2’s 2026 Cybersecurity Workforce Study. The study surveyed 17,332 cybersecurity professionals and decision-makers worldwide. Staffing cuts raise concerns about breach risk 71% of respondents believe t"
+    "summary": "Nearly a third of cybersecurity professionals expect budget cuts and restrictions on hiring, promotions and pay raises over the next 12 months, according to ISC2’s 2026 Cybersecurity Workforce Study. The study surveyed 17,332 cybersecurity professionals and decision-makers worldwide. Staffing cuts raise concerns about breach risk 71% of respondents believe t",
+    "aliases": []
   },
   {
     "id": "2ec605f733781eb0",
@@ -2036,5 +2038,40 @@
         "published": "2026-12-15"
       }
     ]
+  },
+  {
+    "id": "3a4e9f6f97006467",
+    "title": "CVE-2026-153062: A vulnerability has been found in 0x4m4 hexstrike-ai up to d689933ff579d839c676c82b231f8e98326c5f04. This issue affects the function _in_scope of the file…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153062",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-153062",
+    "source": "NIST NVD",
+    "published": "2026-12-16",
+    "summary": "A vulnerability has been found in 0x4m4 hexstrike-ai up to d689933ff579d839c676c82b231f8e98326c5f04. This issue affects the function _in_scope of the file hexstrike_server.py of the component HTTP Testing Framework. Such manipulation leads to incorrect authorization. The attack can be launched remotely. The exploit has been disclosed to the public and may be"
+  },
+  {
+    "id": "106c4a44314257a5",
+    "title": "CVE-2026-142484: The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the…",
+    "url": "https://github.com/advisories/GHSA-wmf2-855c-5h8x",
+    "article_url": "https://github.com/advisories/GHSA-wmf2-855c-5h8x",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-16",
+    "summary": "The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'translations' parameter in all versions up to, and including, 2.35 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject ",
+    "aliases": [
+      {
+        "title": "CVE-2026-142484: The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142484",
+        "source": "NIST NVD",
+        "published": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "37640a3956e37048",
+    "title": "Allstate Blames Service Outage on AI Cyber Attack",
+    "url": "https://www.chicagobusiness.com/insurance/ccb-allstate-ai-cyberattack-technology-outage-20261215/",
+    "article_url": "https://www.chicagobusiness.com/insurance/ccb-allstate-ai-cyberattack-technology-outage-20261215/",
+    "source": "chicagobusiness.com",
+    "published": "2026-12-16",
+    "summary": "The outage last month left customers unable to file claims for more than a week."
   }
 ]
