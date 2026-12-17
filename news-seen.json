@@ -2083,7 +2083,8 @@
     "article_url": "https://www.wiz.io/blog/break-the-identity-chain",
     "source": "Wiz Research",
     "published": "2026-12-16",
-    "summary": "Attackers use each credential they steal to get the next one, moving between people, service accounts, and AI agents, and AI is making that faster. Wiz shows teams where those identity paths lead so they can close them before an attacker does, and catch the ones already in use."
+    "summary": "Attackers use each credential they steal to get the next one, moving between people, service accounts, and AI agents, and AI is making that faster. Wiz shows teams where those identity paths lead so they can close them before an attacker does, and catch the ones already in use.",
+    "aliases": []
   },
   {
     "id": "7dec569f82f5bfa5",
@@ -2092,6 +2093,69 @@
     "article_url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south",
     "source": "aljazeera.com",
     "published": "2026-12-16",
-    "summary": "Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations."
+    "summary": "Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations.",
+    "aliases": []
+  },
+  {
+    "id": "13e0572a1e8a7181",
+    "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+    "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "article_url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "source": "BleepingComputer",
+    "published": "2026-12-17",
+    "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+    "aliases": [
+      {
+        "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+        "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+        "article_url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+        "source": "The Hacker News",
+        "published": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "90de7fd80eb0a4a3",
+    "title": "Control at Speed and Scale Is the New Security Imperative",
+    "url": "https://jfrog.com/blog/the-new-security-imperative/",
+    "article_url": "https://jfrog.com/blog/the-new-security-imperative/",
+    "source": "JFrog Security",
+    "published": "2026-12-17",
+    "summary": "In an era when AI models can scan and fix vulnerabilities even in binaries (it’s firmware today but more will come tomorrow), what happens to supply chain security and governance? It needs to evolve to adapt as well. Our customers have been clear on what they need: immediate and continuous trust and security in their …"
+  },
+  {
+    "id": "d2fedf5a33dad723",
+    "title": "CVE-2026-140282: The WP Wand – AI Content Writer for OpenAI, Claude, Gemini, OpenRouter and Deepseek plugin for WordPress is vulnerable to authorization bypass in all versions up to, and…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140282",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-140282",
+    "source": "NIST NVD",
+    "published": "2026-12-17",
+    "summary": "The WP Wand – AI Content Writer for OpenAI, Claude, Gemini, OpenRouter and Deepseek plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.1.2 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for authenticated attackers, with contributor-level a"
+  },
+  {
+    "id": "4ccf11afeb815a5a",
+    "title": "CVE-2026-154815: Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0. Users are recommended to upgrade…",
+    "url": "https://github.com/advisories/GHSA-p2hj-w28g-m55c",
+    "article_url": "https://github.com/advisories/GHSA-p2hj-w28g-m55c",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-17",
+    "summary": "Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0. Users are recommended to upgrade to version 0.4.0, which fixes the issue.",
+    "aliases": [
+      {
+        "title": "CVE-2026-154815: Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0. Users are recommended to upgrade…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154815",
+        "source": "NIST NVD",
+        "published": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "8ebd3ede8e3773e9",
+    "title": "Ireland 'extremely exposed' to risks of AI bubble – ESRI",
+    "url": "https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/",
+    "article_url": "https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/",
+    "source": "rte.ie",
+    "published": "2026-12-17",
+    "summary": "Ireland is \"extremely exposed\" to the risks of an AI bubble, the Economic and Social Research Institute has warned."
   }
 ]
