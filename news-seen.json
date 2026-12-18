@@ -2121,7 +2121,8 @@
     "article_url": "https://jfrog.com/blog/the-new-security-imperative/",
     "source": "JFrog Security",
     "published": "2026-12-17",
-    "summary": "In an era when AI models can scan and fix vulnerabilities even in binaries (it’s firmware today but more will come tomorrow), what happens to supply chain security and governance? It needs to evolve to adapt as well. Our customers have been clear on what they need: immediate and continuous trust and security in their …"
+    "summary": "In an era when AI models can scan and fix vulnerabilities even in binaries (it’s firmware today but more will come tomorrow), what happens to supply chain security and governance? It needs to evolve to adapt as well. Our customers have been clear on what they need: immediate and continuous trust and security in their …",
+    "aliases": []
   },
   {
     "id": "d2fedf5a33dad723",
@@ -2130,7 +2131,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-140282",
     "source": "NIST NVD",
     "published": "2026-12-17",
-    "summary": "The WP Wand – AI Content Writer for OpenAI, Claude, Gemini, OpenRouter and Deepseek plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.1.2 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for authenticated attackers, with contributor-level a"
+    "summary": "The WP Wand – AI Content Writer for OpenAI, Claude, Gemini, OpenRouter and Deepseek plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.1.2 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for authenticated attackers, with contributor-level a",
+    "aliases": []
   },
   {
     "id": "4ccf11afeb815a5a",
@@ -2156,6 +2158,60 @@
     "article_url": "https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/",
     "source": "rte.ie",
     "published": "2026-12-17",
-    "summary": "Ireland is \"extremely exposed\" to the risks of an AI bubble, the Economic and Social Research Institute has warned."
+    "summary": "Ireland is \"extremely exposed\" to the risks of an AI bubble, the Economic and Social Research Institute has warned.",
+    "aliases": []
+  },
+  {
+    "id": "a0da301d8cb4800c",
+    "title": "CVE-2026-103143: HCL AppScan MCP VSCode Extension is affected by a Vulnerable and Outdated Components vulnerability due to its use of third-party or open-source software components with…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103143",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-103143",
+    "source": "NIST NVD",
+    "published": "2026-12-18",
+    "summary": "HCL AppScan MCP VSCode Extension is affected by a Vulnerable and Outdated Components vulnerability due to its use of third-party or open-source software components with known vulnerabilities, which could allow an attacker to leverage publicly documented exploits, enabling the compromise of the application or underlying system"
+  },
+  {
+    "id": "425837211cc4b311",
+    "title": "CVE-2026-150999: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Syed Balkhi Universally – AI Translation & Multilingual SEO:…",
+    "url": "https://github.com/advisories/GHSA-f4jc-74fr-p5qh",
+    "article_url": "https://github.com/advisories/GHSA-f4jc-74fr-p5qh",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-18",
+    "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Syed Balkhi Universally – AI Translation & Multilingual SEO: Translate Your Site into 110+ Languages universally-language-translation-multilingual-tool allows Reflected XSS.This issue affects Universally – AI Translation & Multilingual SEO: Translate Your Si",
+    "aliases": [
+      {
+        "title": "CVE-2026-150999: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Syed Balkhi Universally – AI Translation & Multilingual SEO:…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150999",
+        "source": "NIST NVD",
+        "published": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "a31d22ef75cd20c1",
+    "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+    "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+    "article_url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+    "source": "SecurityWeek",
+    "published": "2026-12-18",
+    "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited."
+  },
+  {
+    "id": "af9cc8aa66f675aa",
+    "title": "Upwind positions itself for the next phase of AI security as the market consolidates",
+    "url": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
+    "article_url": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
+    "source": "Help Net Security",
+    "published": "2026-12-18",
+    "summary": "The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology’s rapid development? While established technology companies are acquiring specialized vendors to strengthen their AI security capabilities, Upwind is pursuing a differen"
+  },
+  {
+    "id": "c2b894121577beff",
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "article_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "source": "The Hacker News",
+    "published": "2026-12-18",
+    "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions "
   }
 ]
