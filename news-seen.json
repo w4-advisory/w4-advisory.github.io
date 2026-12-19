@@ -2168,7 +2168,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-103143",
     "source": "NIST NVD",
     "published": "2026-12-18",
-    "summary": "HCL AppScan MCP VSCode Extension is affected by a Vulnerable and Outdated Components vulnerability due to its use of third-party or open-source software components with known vulnerabilities, which could allow an attacker to leverage publicly documented exploits, enabling the compromise of the application or underlying system"
+    "summary": "HCL AppScan MCP VSCode Extension is affected by a Vulnerable and Outdated Components vulnerability due to its use of third-party or open-source software components with known vulnerabilities, which could allow an attacker to leverage publicly documented exploits, enabling the compromise of the application or underlying system",
+    "aliases": []
   },
   {
     "id": "425837211cc4b311",
@@ -2194,7 +2195,8 @@
     "article_url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
     "source": "SecurityWeek",
     "published": "2026-12-18",
-    "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited."
+    "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited.",
+    "aliases": []
   },
   {
     "id": "af9cc8aa66f675aa",
@@ -2203,7 +2205,8 @@
     "article_url": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
     "source": "Help Net Security",
     "published": "2026-12-18",
-    "summary": "The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology’s rapid development? While established technology companies are acquiring specialized vendors to strengthen their AI security capabilities, Upwind is pursuing a differen"
+    "summary": "The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology’s rapid development? While established technology companies are acquiring specialized vendors to strengthen their AI security capabilities, Upwind is pursuing a differen",
+    "aliases": []
   },
   {
     "id": "c2b894121577beff",
@@ -2212,6 +2215,16 @@
     "article_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
     "source": "The Hacker News",
     "published": "2026-12-18",
-    "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions "
+    "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions ",
+    "aliases": []
+  },
+  {
+    "id": "167c705623fc5bd0",
+    "title": "Cybersecurity leaders are not alright",
+    "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+    "article_url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+    "source": "TechCrunch",
+    "published": "2026-12-19",
+    "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come."
   }
 ]
