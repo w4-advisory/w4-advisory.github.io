@@ -2227,5 +2227,50 @@
     "published": "2026-12-19",
     "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
     "aliases": []
+  },
+  {
+    "id": "9895366d66aa76ff",
+    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+    "article_url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+    "source": "BleepingComputer",
+    "published": "2026-12-21",
+    "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]"
+  },
+  {
+    "id": "537a197438fe25cf",
+    "title": "CVE-2026-155386: Tracecat is an open-source security automation platform for teams and AI agents. From version 1.0.0-beta.14 to before version 1.0.0-beta.51-rc.14, role-assignment…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155386",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-155386",
+    "source": "NIST NVD",
+    "published": "2026-12-21",
+    "summary": "Tracecat is an open-source security automation platform for teams and AI agents. From version 1.0.0-beta.14 to before version 1.0.0-beta.51-rc.14, role-assignment operations verified that a role existed but did not ensure the caller was permitted to grant all scopes carried by that role. The fix applies the same grant-scope ceiling across direct user, group,"
+  },
+  {
+    "id": "5c070fb779bee0d9",
+    "title": "21st December– Threat Intelligence Report",
+    "url": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
+    "article_url": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
+    "source": "Check Point Research",
+    "published": "2026-12-21",
+    "summary": "For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through syste"
+  },
+  {
+    "id": "5420aade7a716be6",
+    "title": "Ask HN: How do you security-test AI-generated apps before deployment?",
+    "url": "https://news.ycombinator.com/item?id=50990965",
+    "article_url": "https://news.ycombinator.com/item?id=50990965",
+    "source": "news.ycombinator.com",
+    "published": "2026-12-21",
+    "summary": "- Which tools does your team use for penetration testing before each release? - How does your team validate authentication, access control, business logic and API security in AI-generated applications?"
+  },
+  {
+    "id": "fe12d3393ced463e",
+    "title": "Carnegie Mellon University dealing with suspected AI-powered cyberattack",
+    "url": "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/",
+    "article_url": "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/",
+    "source": "wpxi.com",
+    "published": "2026-12-21",
+    "summary": "CMU apparently alerted staff and students Saturday morning around 10:30 a.m."
   }
 ]
