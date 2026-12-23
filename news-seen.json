@@ -2285,7 +2285,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-11599",
     "source": "NIST NVD",
     "published": "2026-12-22",
-    "summary": "A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller. This controller processes a URL annotation from InferenceService resources without proper validation. A user with standard edit permissions can exploit this by setting the annotation to an attacker-controlled URL. This action causes the controller to send its Service Account (SA) bear"
+    "summary": "A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller. This controller processes a URL annotation from InferenceService resources without proper validation. A user with standard edit permissions can exploit this by setting the annotation to an attacker-controlled URL. This action causes the controller to send its Service Account (SA) bear",
+    "aliases": []
   },
   {
     "id": "914a1f40d3c15d91",
@@ -2294,7 +2295,8 @@
     "article_url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
     "source": "BleepingComputer",
     "published": "2026-12-22",
-    "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]"
+    "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+    "aliases": []
   },
   {
     "id": "d34f3ccad3f1452f",
@@ -2303,7 +2305,8 @@
     "article_url": "https://news.ycombinator.com/item?id=51002170",
     "source": "news.ycombinator.com",
     "published": "2026-12-22",
-    "summary": "https://x.com/__alpoge__/status/2134034224642773475?1 Why is Alpöge running into safeguards?"
+    "summary": "https://x.com/__alpoge__/status/2134034224642773475?1 Why is Alpöge running into safeguards?",
+    "aliases": []
   },
   {
     "id": "f9074c4288ddb19f",
@@ -2312,7 +2315,8 @@
     "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
     "source": "Microsoft Security",
     "published": "2026-12-22",
-    "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation."
+    "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.",
+    "aliases": []
   },
   {
     "id": "570a1880712614bb",
@@ -2321,6 +2325,60 @@
     "article_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
     "source": "Google Security",
     "published": "2026-12-22",
-    "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details."
+    "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+    "aliases": []
+  },
+  {
+    "id": "655818426d6034c9",
+    "title": "CVE-2025-71506: Path traversal in AI Hedge Fund",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71506",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2025-71506",
+    "source": "NIST NVD",
+    "published": "2026-12-23",
+    "summary": "AI Hedge Fund before 2.1.0, including v2026.5.9 through v2026.7.10, contains a path traversal vulnerability in save_json_file() that allows unauthenticated attackers to write files outside the outputs directory. Attackers can send POST requests to /storage/save-json with ../ sequences or absolute paths in filename, directly or via DNS rebinding, to overwrite"
+  },
+  {
+    "id": "19b997c918ac2156",
+    "title": "Cyber Incident Velocity in the Age of AI-Enabled Attackers",
+    "url": "https://www.wiz.io/blog/ai-cyber-incident-trends-data",
+    "article_url": "https://www.wiz.io/blog/ai-cyber-incident-trends-data",
+    "source": "Wiz Research",
+    "published": "2026-12-23",
+    "summary": "Vetting the AI-powered attack surge with Wiz Research & CIRT telemetry, public data, and AI capability release timelines."
+  },
+  {
+    "id": "695200f424d84853",
+    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "article_url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-23",
+    "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]"
+  },
+  {
+    "id": "d83434a5cce92232",
+    "title": "CVE-2026-12928: NLTK version 3.10.0-rc1 contains a vulnerability in the NgramCounter component where memory allocation is unbounded during the training of a language model on…",
+    "url": "https://github.com/advisories/GHSA-h4jw-g6pf-v3vj",
+    "article_url": "https://github.com/advisories/GHSA-h4jw-g6pf-v3vj",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-23",
+    "summary": "NLTK version 3.10.0-rc1 contains a vulnerability in the NgramCounter component where memory allocation is unbounded during the training of a language model on attacker-controlled corpora. The n-gram counter stores every n-gram of every order in a nested dictionary tree without a cap on the number of entries. This allows an attacker to supply a corpus with a ",
+    "aliases": [
+      {
+        "title": "CVE-2026-12928: NLTK version 3.10.0-rc1 contains a vulnerability in the NgramCounter component where memory allocation is unbounded during the training of a language model on…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12928",
+        "source": "NIST NVD",
+        "published": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "0d031580265256b3",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "url": "https://news.ycombinator.com/item?id=51020354",
+    "article_url": "https://news.ycombinator.com/item?id=51020354",
+    "source": "news.ycombinator.com",
+    "published": "2026-12-23",
+    "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side."
   }
 ]
