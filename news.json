@@ -1,5 +1,100 @@
 [
   {
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "origin": "news",
+    "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+    "published": "2026-12-24",
+    "published_at": "2026-12-24T13:02:50+00:00",
+    "date_source": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/#publisher-metadata",
+    "article_url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "id": "51c0201efa1f95e1",
+    "added_on": "2026-12-24",
+    "image_fallback": "assets/news/34345ff549a5ca07154f0151.svg",
+    "image": "assets/news/3725c581a63e1e2b77b1f396.webp",
+    "image_kind": "publisher",
+    "image_origin": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg"
+  },
+  {
+    "title": "CVE-2026-110953: A flaw has been found in 777genius agent-teams-ai up to 2.17.10. Affected by this vulnerability is an unknown functionality of the file…",
+    "url": "https://github.com/advisories/GHSA-85fw-5fxw-xm64",
+    "source": "GitHub Security Advisories",
+    "origin": "advisory",
+    "summary": "A flaw has been found in 777genius agent-teams-ai up to 2.17.10. Affected by this vulnerability is an unknown functionality of the file src/main/services/infrastructure/HttpServer.ts of the component Control Plane. Executing a manipulation can lead to missing authentication. The attack is only possible within the local network. The exploit has been published",
+    "published": "2026-12-24",
+    "published_at": "2026-12-24T10:30:18.611000+00:00",
+    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-110953#datePublished",
+    "id": "f5be79f8f3eafb0a",
+    "added_on": "2026-12-24",
+    "aliases": [
+      {
+        "title": "CVE-2026-110953: A flaw has been found in 777genius agent-teams-ai up to 2.17.10. Affected by this vulnerability is an unknown functionality of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110953",
+        "source": "NIST NVD",
+        "published": "2026-12-24"
+      }
+    ],
+    "article_url": "https://github.com/advisories/GHSA-85fw-5fxw-xm64",
+    "image_fallback": "assets/news/69f249ce66a88e658c021dbd.svg",
+    "image": "assets/news/69f249ce66a88e658c021dbd.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-152706: A vulnerability was found in cvat-ai cvat up to 2.86.0. This impacts the function GcsCloudStorageClient.__init of the file cvat/apps/engine/cloud_provider.py of the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152706",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "A vulnerability was found in cvat-ai cvat up to 2.86.0. This impacts the function GcsCloudStorageClient.__init of the file cvat/apps/engine/cloud_provider.py of the component Google Cloud Storage Integration. Performing a manipulation of the argument token_uri results in server-side request forgery. The attack may be initiated remotely. The exploit has been ",
+    "published": "2026-12-24",
+    "published_at": "2026-12-24T09:18:07.753000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-152706#published",
+    "id": "4cf25c02eccce11e",
+    "added_on": "2026-12-24",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-152706",
+    "image_fallback": "assets/news/262e0067248c73ebb27a44ff.svg",
+    "image": "assets/news/262e0067248c73ebb27a44ff.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "How AI 'bad bots' are threatening public access to UK cultural archives",
+    "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+    "source": "theguardian.com",
+    "origin": "hn",
+    "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections",
+    "hn_score": 3,
+    "discussion_url": "https://news.ycombinator.com/item?id=51036004",
+    "article_url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+    "published": "2026-12-24",
+    "published_at": "2026-12-24T07:00:54+00:00",
+    "date_source": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives#publisher-metadata",
+    "id": "8eb52d7999fbba3a",
+    "added_on": "2026-12-24",
+    "image_fallback": "assets/news/207f525b6d7f40859dd93900.svg",
+    "image": "assets/news/f1b5572669921ef379167489.webp",
+    "image_kind": "publisher",
+    "image_origin": "https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3226f0baeec192f31b9d979aab9f5ccd"
+  },
+  {
+    "title": "AI threatens security online, but these Cold War broadcasts remain uncrackable",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+    "source": "npr.org",
+    "origin": "hn",
+    "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+    "hn_score": 3,
+    "discussion_url": "https://news.ycombinator.com/item?id=51036960",
+    "article_url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+    "published": "2026-12-24",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "date_source": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations#publisher-metadata",
+    "id": "9ecc333e30738296",
+    "added_on": "2026-12-24",
+    "image_fallback": "assets/news/74d5fd08f692c32c9cfed9ce.svg",
+    "image": "assets/news/74cc5ea1018fe6a9909e230d.webp",
+    "image_kind": "publisher",
+    "image_origin": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3914x2202+0+135/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2Fca%2F72a704a640c8af4769c639b6a87e%2Fap21078382174970.jpg"
+  },
+  {
     "title": "CVE-2025-71506: Path traversal in AI Hedge Fund",
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71506",
     "source": "NIST NVD",
@@ -1378,125 +1473,5 @@
     "image": "assets/news/a67ce314aca08afde2dca83f.webp",
     "image_kind": "publisher",
     "image_origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg"
-  },
-  {
-    "title": "CVE-2026-136657: IBM ContextForge MCP Gateway could allow an authenticated user to conduct server-side request forgery (SSRF) attacks, caused by improper pinning of resolved addresses…",
-    "url": "https://github.com/advisories/GHSA-53pm-5288-63jw",
-    "source": "GitHub Security Advisories",
-    "origin": "advisory",
-    "summary": "IBM ContextForge MCP Gateway could allow an authenticated user to conduct server-side request forgery (SSRF) attacks, caused by improper pinning of resolved addresses for user-supplied MCP server URLs. An attacker could exploit this vulnerability to list and invoke tools on internal MCP servers reachable from the gateway.",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T02:36:39.003000+00:00",
-    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-136657#datePublished",
-    "id": "898489f95d4a66da",
-    "added_on": "2026-12-02",
-    "aliases": [
-      {
-        "title": "CVE-2026-136657: IBM ContextForge MCP Gateway could allow an authenticated user to conduct server-side request forgery (SSRF) attacks, caused by improper pinning of resolved addresses…",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136657",
-        "source": "NIST NVD",
-        "published": "2026-12-02"
-      }
-    ],
-    "article_url": "https://github.com/advisories/GHSA-53pm-5288-63jw",
-    "image_fallback": "assets/news/54d143fff0dfaead0e6eede4.svg",
-    "image": "assets/news/54d143fff0dfaead0e6eede4.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "CVE-2026-141600: CyberPanel 2.4.2 before 3.0.12 contains an OS command injection vulnerability in the AI Scanner worker file API in aiScanner/api.py that allows holders of a scan…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141600",
-    "source": "NIST NVD",
-    "origin": "advisory",
-    "summary": "CyberPanel 2.4.2 before 3.0.12 contains an OS command injection vulnerability in the AI Scanner worker file API in aiScanner/api.py that allows holders of a scan file-access token or scanner API key to execute shell commands. Attackers can supply a path containing double quotes and command substitution to the list, content, or file handlers, bypassing secure",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T02:17:43.530000+00:00",
-    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-141600#published",
-    "id": "c7a04dd74ab4c6c9",
-    "added_on": "2026-12-02",
-    "aliases": [
-      {
-        "title": "CVE-2026-141600: CyberPanel 2.4.2 before 3.0.12 contains an OS command injection vulnerability in the AI Scanner worker file API in aiScanner/api.py that allows holders of a scan…",
-        "url": "https://github.com/advisories/GHSA-8hwp-77gp-rh5w",
-        "source": "GitHub Security Advisories",
-        "published": "2026-12-02"
-      }
-    ],
-    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-141600",
-    "image_fallback": "assets/news/a3e22279eac91618ad5284a8.svg",
-    "image": "assets/news/a3e22279eac91618ad5284a8.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "CVE-2026-141591: mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp that fails to block IPv4-mapped IPv6…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141591",
-    "source": "NIST NVD",
-    "origin": "advisory",
-    "summary": "mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp that fails to block IPv4-mapped IPv6 addresses. Attackers controlling URLs passed to fetch tools can use hex-form IPv6 literals, trailing-dot localhost, or *.localhost names to reach loopback services, internal hosts, and cloud metad",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T02:17:42.013000+00:00",
-    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-141591#published",
-    "id": "f66e5fa71cc3229e",
-    "added_on": "2026-12-02",
-    "aliases": [
-      {
-        "title": "CVE-2026-141591: mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp that fails to block IPv4-mapped IPv6…",
-        "url": "https://github.com/advisories/GHSA-ppjf-mrw7-5wm8",
-        "source": "GitHub Security Advisories",
-        "published": "2026-12-02"
-      }
-    ],
-    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-141591",
-    "image_fallback": "assets/news/fc76161e4d4fad952d6dac96.svg",
-    "image": "assets/news/fc76161e4d4fad952d6dac96.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "CVE-2026-138207: A flaw has been found in letta-ai letta-code up to 0.34.71. This issue affects the function loadPermissions of the file src/permissions/loader.ts of the component…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138207",
-    "source": "NIST NVD",
-    "origin": "advisory",
-    "summary": "A flaw has been found in letta-ai letta-code up to 0.34.71. This issue affects the function loadPermissions of the file src/permissions/loader.ts of the component Permission Loader. This manipulation causes incorrect control flow scoping. The attack needs to be launched locally. The exploit has been published and may be used. The pull request to fix this iss",
-    "published": "2026-11-29",
-    "published_at": "2026-11-29T09:16:55.793000+00:00",
-    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-138207#published",
-    "id": "403dc44a9d0076f3",
-    "added_on": "2026-11-29",
-    "aliases": [
-      {
-        "title": "CVE-2026-138207: A flaw has been found in letta-ai letta-code up to 0.34.71. This issue affects the function loadPermissions of the file src/permissions/loader.ts of the component…",
-        "url": "https://github.com/advisories/GHSA-75v4-33m7-v829",
-        "source": "GitHub Security Advisories",
-        "published": "2026-11-29"
-      }
-    ],
-    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-138207",
-    "image_fallback": "assets/news/65276fcf7e3b3a6cba6af7a4.svg",
-    "image": "assets/news/65276fcf7e3b3a6cba6af7a4.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "CVE-2026-138111: A security vulnerability has been detected in Armur-Ai Pentest-Swarm-AI up to 0.3.7. Affected by this issue is the function executeWithVars of the file…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138111",
-    "source": "NIST NVD",
-    "origin": "advisory",
-    "summary": "A security vulnerability has been detected in Armur-Ai Pentest-Swarm-AI up to 0.3.7. Affected by this issue is the function executeWithVars of the file internal/agent/exploit/executor.go of the component Exploit Executor. Such manipulation leads to improper authorization. The attack may be performed from remote. The exploit has been disclosed publicly and ma",
-    "published": "2026-11-29",
-    "published_at": "2026-11-29T04:17:10.397000+00:00",
-    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-138111#published",
-    "id": "7a53479aa85ec79b",
-    "added_on": "2026-11-29",
-    "aliases": [
-      {
-        "title": "CVE-2026-138111: A security vulnerability has been detected in Armur-Ai Pentest-Swarm-AI up to 0.3.7. Affected by this issue is the function executeWithVars of the file…",
-        "url": "https://github.com/advisories/GHSA-gcgv-wg49-4r9x",
-        "source": "GitHub Security Advisories",
-        "published": "2026-11-29"
-      }
-    ],
-    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-138111",
-    "image_fallback": "assets/news/5df8a84970c32b3290546adb.svg",
-    "image": "assets/news/5df8a84970c32b3290546adb.svg",
-    "image_kind": "headline"
   }
 ]

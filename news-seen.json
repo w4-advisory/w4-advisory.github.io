@@ -2335,7 +2335,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2025-71506",
     "source": "NIST NVD",
     "published": "2026-12-23",
-    "summary": "AI Hedge Fund before 2.1.0, including v2026.5.9 through v2026.7.10, contains a path traversal vulnerability in save_json_file() that allows unauthenticated attackers to write files outside the outputs directory. Attackers can send POST requests to /storage/save-json with ../ sequences or absolute paths in filename, directly or via DNS rebinding, to overwrite"
+    "summary": "AI Hedge Fund before 2.1.0, including v2026.5.9 through v2026.7.10, contains a path traversal vulnerability in save_json_file() that allows unauthenticated attackers to write files outside the outputs directory. Attackers can send POST requests to /storage/save-json with ../ sequences or absolute paths in filename, directly or via DNS rebinding, to overwrite",
+    "aliases": []
   },
   {
     "id": "19b997c918ac2156",
@@ -2344,7 +2345,8 @@
     "article_url": "https://www.wiz.io/blog/ai-cyber-incident-trends-data",
     "source": "Wiz Research",
     "published": "2026-12-23",
-    "summary": "Vetting the AI-powered attack surge with Wiz Research & CIRT telemetry, public data, and AI capability release timelines."
+    "summary": "Vetting the AI-powered attack surge with Wiz Research & CIRT telemetry, public data, and AI capability release timelines.",
+    "aliases": []
   },
   {
     "id": "695200f424d84853",
@@ -2353,7 +2355,8 @@
     "article_url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
     "source": "BleepingComputer",
     "published": "2026-12-23",
-    "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]"
+    "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+    "aliases": []
   },
   {
     "id": "d83434a5cce92232",
@@ -2379,6 +2382,60 @@
     "article_url": "https://news.ycombinator.com/item?id=51020354",
     "source": "news.ycombinator.com",
     "published": "2026-12-23",
-    "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side."
+    "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side.",
+    "aliases": []
+  },
+  {
+    "id": "51c0201efa1f95e1",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "article_url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-24",
+    "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
+  },
+  {
+    "id": "f5be79f8f3eafb0a",
+    "title": "CVE-2026-110953: A flaw has been found in 777genius agent-teams-ai up to 2.17.10. Affected by this vulnerability is an unknown functionality of the file…",
+    "url": "https://github.com/advisories/GHSA-85fw-5fxw-xm64",
+    "article_url": "https://github.com/advisories/GHSA-85fw-5fxw-xm64",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-24",
+    "summary": "A flaw has been found in 777genius agent-teams-ai up to 2.17.10. Affected by this vulnerability is an unknown functionality of the file src/main/services/infrastructure/HttpServer.ts of the component Control Plane. Executing a manipulation can lead to missing authentication. The attack is only possible within the local network. The exploit has been published",
+    "aliases": [
+      {
+        "title": "CVE-2026-110953: A flaw has been found in 777genius agent-teams-ai up to 2.17.10. Affected by this vulnerability is an unknown functionality of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110953",
+        "source": "NIST NVD",
+        "published": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "4cf25c02eccce11e",
+    "title": "CVE-2026-152706: A vulnerability was found in cvat-ai cvat up to 2.86.0. This impacts the function GcsCloudStorageClient.__init of the file cvat/apps/engine/cloud_provider.py of the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152706",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-152706",
+    "source": "NIST NVD",
+    "published": "2026-12-24",
+    "summary": "A vulnerability was found in cvat-ai cvat up to 2.86.0. This impacts the function GcsCloudStorageClient.__init of the file cvat/apps/engine/cloud_provider.py of the component Google Cloud Storage Integration. Performing a manipulation of the argument token_uri results in server-side request forgery. The attack may be initiated remotely. The exploit has been "
+  },
+  {
+    "id": "8eb52d7999fbba3a",
+    "title": "How AI 'bad bots' are threatening public access to UK cultural archives",
+    "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+    "article_url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+    "source": "theguardian.com",
+    "published": "2026-12-24",
+    "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections"
+  },
+  {
+    "id": "9ecc333e30738296",
+    "title": "AI threatens security online, but these Cold War broadcasts remain uncrackable",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+    "article_url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+    "source": "npr.org",
+    "published": "2026-12-24",
+    "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say."
   }
 ]
