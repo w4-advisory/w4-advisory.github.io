@@ -1,5 +1,117 @@
 [
   {
+    "title": "CVE-2026-159313: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in AtlasAiDev MCP Server for WordPress…",
+    "url": "https://github.com/advisories/GHSA-427j-997v-ppc2",
+    "source": "GitHub Security Advisories",
+    "origin": "advisory",
+    "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in AtlasAiDev MCP Server for WordPress ai-workflow-automation-ai-agent-hub allows Stored XSS.This issue affects MCP Server for WordPress: from n/a before 2.0.10.",
+    "published": "2026-12-25",
+    "published_at": "2026-12-25T08:20:18.758000+00:00",
+    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-159313#datePublished",
+    "id": "010fd5349e486b5d",
+    "added_on": "2026-12-25",
+    "aliases": [
+      {
+        "title": "CVE-2026-159313: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in AtlasAiDev MCP Server for WordPress…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159313",
+        "source": "NIST NVD",
+        "published": "2026-12-25"
+      }
+    ],
+    "article_url": "https://github.com/advisories/GHSA-427j-997v-ppc2",
+    "image_fallback": "assets/news/0937cc78d035a98b04918bf7.svg",
+    "image": "assets/news/0937cc78d035a98b04918bf7.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-159363: A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_transfer of the file…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159363",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp of the component AMF SBI Interface. This manipulation causes uncaught exception. It is possible to initiate the attack remotely. The vendor was contacted early about th",
+    "published": "2026-12-25",
+    "published_at": "2026-12-25T07:18:33.180000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-159363#published",
+    "id": "07c95c738f1f90e2",
+    "added_on": "2026-12-25",
+    "aliases": [
+      {
+        "title": "CVE-2026-159363: A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_transfer of the file…",
+        "url": "https://github.com/advisories/GHSA-9mjc-vm4c-89hh",
+        "source": "GitHub Security Advisories",
+        "published": "2026-12-25"
+      }
+    ],
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-159363",
+    "image_fallback": "assets/news/d98b0e77e8fc6b0c760b6b62.svg",
+    "image": "assets/news/d98b0e77e8fc6b0c760b6b62.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-159365: A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. Affected is the function udr_http2_server::start of the file…",
+    "url": "https://github.com/advisories/GHSA-96fh-7v6x-2677",
+    "source": "GitHub Security Advisories",
+    "origin": "advisory",
+    "summary": "A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. Affected is the function udr_http2_server::start of the file src/api_server/udr-http2-server.cpp of the component UDR SBI Interface. Performing a manipulation results in interpretation conflict. The attack can be initiated remotely. The exploit is now public and may be used. The",
+    "published": "2026-12-25",
+    "published_at": "2026-12-25T07:00:09.568000+00:00",
+    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-159365#datePublished",
+    "id": "4942408e35ff5faa",
+    "added_on": "2026-12-25",
+    "aliases": [
+      {
+        "title": "CVE-2026-159365: A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. Affected is the function udr_http2_server::start of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159365",
+        "source": "NIST NVD",
+        "published": "2026-12-25"
+      }
+    ],
+    "article_url": "https://github.com/advisories/GHSA-96fh-7v6x-2677",
+    "image_fallback": "assets/news/aea8a85265dd028ecc62c301.svg",
+    "image": "assets/news/aea8a85265dd028ecc62c301.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-159364: A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This impacts the function n1_n2_message_transfer of the file…",
+    "url": "https://github.com/advisories/GHSA-pv7j-mm9c-v44g",
+    "source": "GitHub Security Advisories",
+    "origin": "advisory",
+    "summary": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This impacts the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp. Such manipulation of the argument bcEmptyAreaList leads to uncaught exception. It is possible to launch the attack remotely. Upgrading to version 2.2.2 wil",
+    "published": "2026-12-25",
+    "published_at": "2026-12-25T06:45:10.406000+00:00",
+    "date_source": "https://cveawg.mitre.org/api/cve/CVE-2026-159364#datePublished",
+    "id": "c82aea436a039444",
+    "added_on": "2026-12-25",
+    "aliases": [
+      {
+        "title": "CVE-2026-159364: A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This impacts the function n1_n2_message_transfer of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159364",
+        "source": "NIST NVD",
+        "published": "2026-12-25"
+      }
+    ],
+    "article_url": "https://github.com/advisories/GHSA-pv7j-mm9c-v44g",
+    "image_fallback": "assets/news/927fa44f03b88f14b0e01de8.svg",
+    "image": "assets/news/927fa44f03b88f14b0e01de8.svg",
+    "image_kind": "headline"
+  },
+  {
+    "title": "CVE-2026-159335: A vulnerability was detected in Anil-matcha Open-Generative-AI 2.1.0. Impacted is the function validateUploadProxyTarget of the file src/lib/uploadProxyTarget.js of the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159335",
+    "source": "NIST NVD",
+    "origin": "advisory",
+    "summary": "A vulnerability was detected in Anil-matcha Open-Generative-AI 2.1.0. Impacted is the function validateUploadProxyTarget of the file src/lib/uploadProxyTarget.js of the component Upload Proxy. The manipulation of the argument x-proxy-target-url results in server-side request forgery. The attack may be launched remotely. The exploit is now public and may be u",
+    "published": "2026-12-25",
+    "published_at": "2026-12-25T01:18:33.943000+00:00",
+    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-159335#published",
+    "id": "059ea8a088f77040",
+    "added_on": "2026-12-25",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-159335",
+    "image_fallback": "assets/news/1f0e41a8f926d89515abd2c6.svg",
+    "image": "assets/news/1f0e41a8f926d89515abd2c6.svg",
+    "image_kind": "headline"
+  },
+  {
     "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
     "source": "BleepingComputer",
@@ -1391,87 +1503,5 @@
     "image_kind": "publisher",
     "article_url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
     "image_origin": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt68257ec1bf17bf37/6b103fcae912e1cac138ae95/Ghana_currency-RODWORKS-Getty.jpg?disable=upscale&width=1200&height=630&fit=crop"
-  },
-  {
-    "title": "Akeyless traces exposed credentials to the systems they put at risk",
-    "url": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
-    "source": "Help Net Security",
-    "origin": "news",
-    "summary": "Akeyless has announced the general availability of Akeyless Identity & Secrets Intelligence. Enterprises can now uncover unmanaged identities, exposed credentials, and risky access across their environments. Contextual intelligence reveals how these exposures threaten critical systems and data, while AI-powered guidance accelerates remediation. With this lat",
-    "published": "2026-12-03",
-    "published_at": "2026-12-03T08:35:28+00:00",
-    "date_source": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/#publisher-metadata",
-    "article_url": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
-    "id": "1aa6b4263e527549",
-    "added_on": "2026-12-03",
-    "image_fallback": "assets/news/c042cb78f3b24cd189737e52.svg",
-    "image": "assets/news/1d42bd0c620ded285d2c829e.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp"
-  },
-  {
-    "title": "CVE-2026-126004: The JS Help Desk – AI-Powered Support & Ticketing System plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'jsticket_message' parameter in all…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126004",
-    "source": "NIST NVD",
-    "origin": "advisory",
-    "summary": "The JS Help Desk – AI-Powered Support & Ticketing System plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'jsticket_message' parameter in all versions up to, and including, 5.0.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages th",
-    "published": "2026-12-03",
-    "published_at": "2026-12-03T07:17:17+00:00",
-    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-126004#published",
-    "id": "8c5a048f1559f6de",
-    "added_on": "2026-12-03",
-    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-126004",
-    "image_fallback": "assets/news/c6608069c2e0832e3077b0e2.svg",
-    "image": "assets/news/c6608069c2e0832e3077b0e2.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "CVE-2026-128867: IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128867",
-    "source": "NIST NVD",
-    "origin": "advisory",
-    "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed custom component code, before the administrator-only check was a",
-    "published": "2026-12-03",
-    "published_at": "2026-12-03T03:18:43.417000+00:00",
-    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-128867#published",
-    "id": "885aae89ebe20f06",
-    "added_on": "2026-12-03",
-    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-128867",
-    "image_fallback": "assets/news/5305d3cac02b03300922dfe0.svg",
-    "image": "assets/news/5305d3cac02b03300922dfe0.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "CVE-2026-59336: Applications using spring-ai-bedrock-converse to build multi-modal chat requests for Amazon Bedrock are vulnerable to a Server-Side Request Forgery (SSRF) attack via…",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59336",
-    "source": "NIST NVD",
-    "origin": "advisory",
-    "summary": "Applications using spring-ai-bedrock-converse to build multi-modal chat requests for Amazon Bedrock are vulnerable to a Server-Side Request Forgery (SSRF) attack via media URLs. This is due to an incomplete blocklist in URLValidator.isBlockedAddress(InetAddress) , the shared predicate used by every SSRF defense layer in the media-fetching path. The predicate",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T08:17:39.080000+00:00",
-    "date_source": "https://nvd.nist.gov/vuln/detail/CVE-2026-59336#published",
-    "id": "bd8ea8de59db9bb7",
-    "added_on": "2026-12-02",
-    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-59336",
-    "image_fallback": "assets/news/aff2b1007aa2f00e4d4c0369.svg",
-    "image": "assets/news/aff2b1007aa2f00e4d4c0369.svg",
-    "image_kind": "headline"
-  },
-  {
-    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-    "source": "The Hacker News",
-    "origin": "news",
-    "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adj",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T06:22:00+00:00",
-    "date_source": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html#publisher-metadata",
-    "article_url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-    "id": "3821056ce961c81f",
-    "added_on": "2026-12-02",
-    "image_fallback": "assets/news/32fa368d3df9ee74cb7bab16.svg",
-    "image": "assets/news/a67ce314aca08afde2dca83f.webp",
-    "image_kind": "publisher",
-    "image_origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg"
   }
 ]

@@ -2392,7 +2392,8 @@
     "article_url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
     "source": "BleepingComputer",
     "published": "2026-12-24",
-    "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
+    "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+    "aliases": []
   },
   {
     "id": "f5be79f8f3eafb0a",
@@ -2418,7 +2419,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-152706",
     "source": "NIST NVD",
     "published": "2026-12-24",
-    "summary": "A vulnerability was found in cvat-ai cvat up to 2.86.0. This impacts the function GcsCloudStorageClient.__init of the file cvat/apps/engine/cloud_provider.py of the component Google Cloud Storage Integration. Performing a manipulation of the argument token_uri results in server-side request forgery. The attack may be initiated remotely. The exploit has been "
+    "summary": "A vulnerability was found in cvat-ai cvat up to 2.86.0. This impacts the function GcsCloudStorageClient.__init of the file cvat/apps/engine/cloud_provider.py of the component Google Cloud Storage Integration. Performing a manipulation of the argument token_uri results in server-side request forgery. The attack may be initiated remotely. The exploit has been ",
+    "aliases": []
   },
   {
     "id": "8eb52d7999fbba3a",
@@ -2427,7 +2429,8 @@
     "article_url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
     "source": "theguardian.com",
     "published": "2026-12-24",
-    "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections"
+    "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections",
+    "aliases": []
   },
   {
     "id": "9ecc333e30738296",
@@ -2436,6 +2439,84 @@
     "article_url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
     "source": "npr.org",
     "published": "2026-12-24",
-    "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say."
+    "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+    "aliases": []
+  },
+  {
+    "id": "010fd5349e486b5d",
+    "title": "CVE-2026-159313: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in AtlasAiDev MCP Server for WordPress…",
+    "url": "https://github.com/advisories/GHSA-427j-997v-ppc2",
+    "article_url": "https://github.com/advisories/GHSA-427j-997v-ppc2",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-25",
+    "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in AtlasAiDev MCP Server for WordPress ai-workflow-automation-ai-agent-hub allows Stored XSS.This issue affects MCP Server for WordPress: from n/a before 2.0.10.",
+    "aliases": [
+      {
+        "title": "CVE-2026-159313: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in AtlasAiDev MCP Server for WordPress…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159313",
+        "source": "NIST NVD",
+        "published": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "07c95c738f1f90e2",
+    "title": "CVE-2026-159363: A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_transfer of the file…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159363",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-159363",
+    "source": "NIST NVD",
+    "published": "2026-12-25",
+    "summary": "A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp of the component AMF SBI Interface. This manipulation causes uncaught exception. It is possible to initiate the attack remotely. The vendor was contacted early about th",
+    "aliases": [
+      {
+        "title": "CVE-2026-159363: A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_transfer of the file…",
+        "url": "https://github.com/advisories/GHSA-9mjc-vm4c-89hh",
+        "source": "GitHub Security Advisories",
+        "published": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "4942408e35ff5faa",
+    "title": "CVE-2026-159365: A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. Affected is the function udr_http2_server::start of the file…",
+    "url": "https://github.com/advisories/GHSA-96fh-7v6x-2677",
+    "article_url": "https://github.com/advisories/GHSA-96fh-7v6x-2677",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-25",
+    "summary": "A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. Affected is the function udr_http2_server::start of the file src/api_server/udr-http2-server.cpp of the component UDR SBI Interface. Performing a manipulation results in interpretation conflict. The attack can be initiated remotely. The exploit is now public and may be used. The",
+    "aliases": [
+      {
+        "title": "CVE-2026-159365: A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. Affected is the function udr_http2_server::start of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159365",
+        "source": "NIST NVD",
+        "published": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "c82aea436a039444",
+    "title": "CVE-2026-159364: A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This impacts the function n1_n2_message_transfer of the file…",
+    "url": "https://github.com/advisories/GHSA-pv7j-mm9c-v44g",
+    "article_url": "https://github.com/advisories/GHSA-pv7j-mm9c-v44g",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-25",
+    "summary": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This impacts the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp. Such manipulation of the argument bcEmptyAreaList leads to uncaught exception. It is possible to launch the attack remotely. Upgrading to version 2.2.2 wil",
+    "aliases": [
+      {
+        "title": "CVE-2026-159364: A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This impacts the function n1_n2_message_transfer of the file…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159364",
+        "source": "NIST NVD",
+        "published": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "059ea8a088f77040",
+    "title": "CVE-2026-159335: A vulnerability was detected in Anil-matcha Open-Generative-AI 2.1.0. Impacted is the function validateUploadProxyTarget of the file src/lib/uploadProxyTarget.js of the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159335",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-159335",
+    "source": "NIST NVD",
+    "published": "2026-12-25",
+    "summary": "A vulnerability was detected in Anil-matcha Open-Generative-AI 2.1.0. Impacted is the function validateUploadProxyTarget of the file src/lib/uploadProxyTarget.js of the component Upload Proxy. The manipulation of the argument x-proxy-target-url results in server-side request forgery. The attack may be launched remotely. The exploit is now public and may be u"
   }
 ]
