@@ -2517,6 +2517,42 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-159335",
     "source": "NIST NVD",
     "published": "2026-12-25",
-    "summary": "A vulnerability was detected in Anil-matcha Open-Generative-AI 2.1.0. Impacted is the function validateUploadProxyTarget of the file src/lib/uploadProxyTarget.js of the component Upload Proxy. The manipulation of the argument x-proxy-target-url results in server-side request forgery. The attack may be launched remotely. The exploit is now public and may be u"
+    "summary": "A vulnerability was detected in Anil-matcha Open-Generative-AI 2.1.0. Impacted is the function validateUploadProxyTarget of the file src/lib/uploadProxyTarget.js of the component Upload Proxy. The manipulation of the argument x-proxy-target-url results in server-side request forgery. The attack may be launched remotely. The exploit is now public and may be u",
+    "aliases": []
+  },
+  {
+    "id": "dd704162d8d25a65",
+    "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "article_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "source": "BleepingComputer",
+    "published": "2026-12-26",
+    "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]"
+  },
+  {
+    "id": "6cd86eead6df6077",
+    "title": "Quoting Sholto Douglas, Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "article_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "source": "Simon Willison",
+    "published": "2026-12-26",
+    "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, an"
+  },
+  {
+    "id": "453cf4a9ead6be15",
+    "title": "CVE-2026-160128: llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust memory…",
+    "url": "https://github.com/advisories/GHSA-vhcg-gfgp-h37f",
+    "article_url": "https://github.com/advisories/GHSA-vhcg-gfgp-h37f",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-26",
+    "summary": "llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust memory via unbounded prefill response buffering. Attackers can send long prompts with prompt_logprobs so bufferedResponseWriter and json.Unmarshal consume gigabytes, getting the sidecar pod OOM-kille",
+    "aliases": [
+      {
+        "title": "CVE-2026-160128: llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust memory…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160128",
+        "source": "NIST NVD",
+        "published": "2026-12-26"
+      }
+    ]
   }
 ]
