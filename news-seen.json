@@ -2527,7 +2527,8 @@
     "article_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
     "source": "BleepingComputer",
     "published": "2026-12-26",
-    "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]"
+    "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+    "aliases": []
   },
   {
     "id": "6cd86eead6df6077",
@@ -2536,7 +2537,8 @@
     "article_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
     "source": "Simon Willison",
     "published": "2026-12-26",
-    "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, an"
+    "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, an",
+    "aliases": []
   },
   {
     "id": "453cf4a9ead6be15",
@@ -2552,6 +2554,75 @@
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160128",
         "source": "NIST NVD",
         "published": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "5fe3df8bf9cfce2a",
+    "title": "CVE-2026-160178: A vulnerability was identified in oumi-ai oumi up to 0.10.1. This issue affects the function…",
+    "url": "https://github.com/advisories/GHSA-gwh5-mm9j-8x5m",
+    "article_url": "https://github.com/advisories/GHSA-gwh5-mm9j-8x5m",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-27",
+    "summary": "A vulnerability was identified in oumi-ai oumi up to 0.10.1. This issue affects the function FSDPModelMerger._load_rank_zero_state_dict/FSDPModelMerger._load_and_merge_state_dicts/MegatronModelMerger._load_state_dicts of the file src/oumi/utils/verl_utils/model_merger.py of the component Model Merger. The manipulation leads to deserialization. The attack can",
+    "aliases": [
+      {
+        "title": "CVE-2026-160178: A vulnerability was identified in oumi-ai oumi up to 0.10.1. This issue affects the function…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160178",
+        "source": "NIST NVD",
+        "published": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "a09ce8be47df46d5",
+    "title": "CVE-2026-150896: Missing Authorization vulnerability in Mehul Gohil Aculect AI Companion aculect-ai-companion allows Exploiting Incorrectly Configured Access Control Security Levels.This…",
+    "url": "https://github.com/advisories/GHSA-jg7v-p4rq-vxfg",
+    "article_url": "https://github.com/advisories/GHSA-jg7v-p4rq-vxfg",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-27",
+    "summary": "Missing Authorization vulnerability in Mehul Gohil Aculect AI Companion aculect-ai-companion allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Aculect AI Companion: from n/a before 0.8.4.",
+    "aliases": [
+      {
+        "title": "CVE-2026-150896: Missing Authorization vulnerability in Mehul Gohil Aculect AI Companion aculect-ai-companion allows Exploiting Incorrectly Configured Access Control Security Levels.This…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150896",
+        "source": "NIST NVD",
+        "published": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "0bdc7ffd312fd55c",
+    "title": "CVE-2026-114414: The ShortPixel Image Optimizer WordPress plugin before 6.6.2 does not perform an administrator-level authorization check or a per-item ownership check on one of its AI…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114414",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-114414",
+    "source": "NIST NVD",
+    "published": "2026-12-27",
+    "summary": "The ShortPixel Image Optimizer WordPress plugin before 6.6.2 does not perform an administrator-level authorization check or a per-item ownership check on one of its AI image-preview AJAX actions, allowing users with Contributor-level access and above to run the AI preview pipeline against media items they do not own, disclosing the generated AI metadata and "
+  },
+  {
+    "id": "06f79bd70af4d0f5",
+    "title": "CVE-2026-114413: The ShortPixel Image Optimizer WordPress plugin before 6.6.2 does not perform a per-item ownership check on one of its AJAX actions for AI alt-text generation, allowing…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114413",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-114413",
+    "source": "NIST NVD",
+    "published": "2026-12-27",
+    "summary": "The ShortPixel Image Optimizer WordPress plugin before 6.6.2 does not perform a per-item ownership check on one of its AJAX actions for AI alt-text generation, allowing users with Contributor-level access and above to run AI alt-text generation against media items they do not own, overwriting the targeted items' alt text, title, caption and description and c"
+  },
+  {
+    "id": "8b7679ca91f8ac7c",
+    "title": "CVE-2026-155229: The WindCodex SwitchUser WordPress plugin before 1.0.1 does not check that the target account belongs to the current site, nor consider its roles on other sites of a…",
+    "url": "https://github.com/advisories/GHSA-333h-jfgh-499g",
+    "article_url": "https://github.com/advisories/GHSA-333h-jfgh-499g",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-27",
+    "summary": "The WindCodex SwitchUser WordPress plugin before 1.0.1 does not check that the target account belongs to the current site, nor consider its roles on other sites of a multisite network, before letting an allowed switcher log in as it, allowing users with a role such as Contributor or above that has been granted user switching to take over Administrator accoun",
+    "aliases": [
+      {
+        "title": "CVE-2026-155229: The WindCodex SwitchUser WordPress plugin before 1.0.1 does not check that the target account belongs to the current site, nor consider its roles on other sites of a…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155229",
+        "source": "NIST NVD",
+        "published": "2026-12-27"
       }
     ]
   }
