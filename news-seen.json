@@ -2598,7 +2598,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-114414",
     "source": "NIST NVD",
     "published": "2026-12-27",
-    "summary": "The ShortPixel Image Optimizer WordPress plugin before 6.6.2 does not perform an administrator-level authorization check or a per-item ownership check on one of its AI image-preview AJAX actions, allowing users with Contributor-level access and above to run the AI preview pipeline against media items they do not own, disclosing the generated AI metadata and "
+    "summary": "The ShortPixel Image Optimizer WordPress plugin before 6.6.2 does not perform an administrator-level authorization check or a per-item ownership check on one of its AI image-preview AJAX actions, allowing users with Contributor-level access and above to run the AI preview pipeline against media items they do not own, disclosing the generated AI metadata and ",
+    "aliases": []
   },
   {
     "id": "06f79bd70af4d0f5",
@@ -2607,7 +2608,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-114413",
     "source": "NIST NVD",
     "published": "2026-12-27",
-    "summary": "The ShortPixel Image Optimizer WordPress plugin before 6.6.2 does not perform a per-item ownership check on one of its AJAX actions for AI alt-text generation, allowing users with Contributor-level access and above to run AI alt-text generation against media items they do not own, overwriting the targeted items' alt text, title, caption and description and c"
+    "summary": "The ShortPixel Image Optimizer WordPress plugin before 6.6.2 does not perform a per-item ownership check on one of its AJAX actions for AI alt-text generation, allowing users with Contributor-level access and above to run AI alt-text generation against media items they do not own, overwriting the targeted items' alt text, title, caption and description and c",
+    "aliases": []
   },
   {
     "id": "8b7679ca91f8ac7c",
@@ -2625,5 +2627,50 @@
         "published": "2026-12-27"
       }
     ]
+  },
+  {
+    "id": "4e90e21f3a2d6336",
+    "title": "Attacker Stole Oh-My-Pi's AI Bot Key, Then Planted Rules the Bot Followed",
+    "url": "https://safedep.io/blog/oh-my-pi-roboomp-memory",
+    "article_url": "https://safedep.io/blog/oh-my-pi-roboomp-memory",
+    "source": "safedep.io",
+    "published": "2026-12-28",
+    "summary": "In an authorized test, code in pull requests got the push key of oh-my-pi's AI review bot and wrote a rule that the bot followed. See the code, the fixes and what to change in your own bot."
+  },
+  {
+    "id": "9582152fbbfece64",
+    "title": "Anthropic removes Claude app system scanner after privacy backlash",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "article_url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "source": "BleepingComputer",
+    "published": "2026-12-28",
+    "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]"
+  },
+  {
+    "id": "02683a1d67f54111",
+    "title": "CVE-2026-113376: Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: from 2.0.1 through 2.0.3. When AI chat and a…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113376",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-113376",
+    "source": "NIST NVD",
+    "published": "2026-12-28",
+    "summary": "Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: from 2.0.1 through 2.0.3. When AI chat and a VectorSearch plugin are enabled, semantic search did not enforce content visibility checks, allowing authenticated users to retrieve hidden, pending, or deleted question and answer content. Users ar"
+  },
+  {
+    "id": "356eddfcc27a0054",
+    "title": "Ask HN: Where are all the AI driven cyberattacks?",
+    "url": "https://news.ycombinator.com/item?id=51082690",
+    "article_url": "https://news.ycombinator.com/item?id=51082690",
+    "source": "news.ycombinator.com",
+    "published": "2026-12-28",
+    "summary": "There is/was a talk of exponential rise in AI driven cyber attacks this holiday season and continuing in 2027. I did see some news but nothing serious I could make out."
+  },
+  {
+    "id": "778732e629175840",
+    "title": "Companies give AI agents human-level access, often without a key security control",
+    "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+    "article_url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+    "source": "Help Net Security",
+    "published": "2026-12-28",
+    "summary": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold human-level permissions or more, 51% answered “no” for at l"
   }
 ]
