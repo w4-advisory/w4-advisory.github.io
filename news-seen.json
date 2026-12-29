@@ -2635,7 +2635,8 @@
     "article_url": "https://safedep.io/blog/oh-my-pi-roboomp-memory",
     "source": "safedep.io",
     "published": "2026-12-28",
-    "summary": "In an authorized test, code in pull requests got the push key of oh-my-pi's AI review bot and wrote a rule that the bot followed. See the code, the fixes and what to change in your own bot."
+    "summary": "In an authorized test, code in pull requests got the push key of oh-my-pi's AI review bot and wrote a rule that the bot followed. See the code, the fixes and what to change in your own bot.",
+    "aliases": []
   },
   {
     "id": "9582152fbbfece64",
@@ -2644,7 +2645,8 @@
     "article_url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
     "source": "BleepingComputer",
     "published": "2026-12-28",
-    "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]"
+    "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+    "aliases": []
   },
   {
     "id": "02683a1d67f54111",
@@ -2653,7 +2655,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-113376",
     "source": "NIST NVD",
     "published": "2026-12-28",
-    "summary": "Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: from 2.0.1 through 2.0.3. When AI chat and a VectorSearch plugin are enabled, semantic search did not enforce content visibility checks, allowing authenticated users to retrieve hidden, pending, or deleted question and answer content. Users ar"
+    "summary": "Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: from 2.0.1 through 2.0.3. When AI chat and a VectorSearch plugin are enabled, semantic search did not enforce content visibility checks, allowing authenticated users to retrieve hidden, pending, or deleted question and answer content. Users ar",
+    "aliases": []
   },
   {
     "id": "356eddfcc27a0054",
@@ -2662,7 +2665,8 @@
     "article_url": "https://news.ycombinator.com/item?id=51082690",
     "source": "news.ycombinator.com",
     "published": "2026-12-28",
-    "summary": "There is/was a talk of exponential rise in AI driven cyber attacks this holiday season and continuing in 2027. I did see some news but nothing serious I could make out."
+    "summary": "There is/was a talk of exponential rise in AI driven cyber attacks this holiday season and continuing in 2027. I did see some news but nothing serious I could make out.",
+    "aliases": []
   },
   {
     "id": "778732e629175840",
@@ -2671,6 +2675,60 @@
     "article_url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
     "source": "Help Net Security",
     "published": "2026-12-28",
-    "summary": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold human-level permissions or more, 51% answered “no” for at l"
+    "summary": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold human-level permissions or more, 51% answered “no” for at l",
+    "aliases": []
+  },
+  {
+    "id": "2906d8413b97a603",
+    "title": "CVE-2026-162006: llm-d-router 0.4.0 through 1.1.0 contains a missing resource release vulnerability in the pd-sidecar proxy that allows unauthenticated attackers to pin KV cache blocks…",
+    "url": "https://github.com/advisories/GHSA-hg3r-84jm-6g37",
+    "article_url": "https://github.com/advisories/GHSA-hg3r-84jm-6g37",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-29",
+    "summary": "llm-d-router 0.4.0 through 1.1.0 contains a missing resource release vulnerability in the pd-sidecar proxy that allows unauthenticated attackers to pin KV cache blocks on prefill pods. Attackers can send long prompts with min_tokens greater than max_tokens, or stream_options without stream, so decode rejects requests while prefill KV blocks stay pinned, degr",
+    "aliases": [
+      {
+        "title": "CVE-2026-162006: llm-d-router 0.4.0 through 1.1.0 contains a missing resource release vulnerability in the pd-sidecar proxy that allows unauthenticated attackers to pin KV cache blocks…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162006",
+        "source": "NIST NVD",
+        "published": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "dc79d5363e278316",
+    "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+    "url": "https://news.ycombinator.com/item?id=51104172",
+    "article_url": "https://news.ycombinator.com/item?id=51104172",
+    "source": "news.ycombinator.com",
+    "published": "2026-12-29",
+    "summary": "with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile & cricumvent ads on e.g. Spotify / Youtube / others. One can easily save a few 100 bucks / year by not having to subscribe anymore, e.g. to spotify This ofc is illegal (and unethical) and a risk, one can get sued, banned, it takes effort & h"
+  },
+  {
+    "id": "6771e23845df00be",
+    "title": "AI generated misinformation circulates online in hours after US attack on Cuba",
+    "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+    "article_url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+    "source": "theguardian.com",
+    "published": "2026-12-29",
+    "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes"
+  },
+  {
+    "id": "459a5ffefccdce74",
+    "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+    "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+    "article_url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+    "source": "Embrace The Red",
+    "published": "2026-12-29",
+    "summary": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account. I talked"
+  },
+  {
+    "id": "730e1fddec479f5b",
+    "title": "CVE-2026-161353: langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161353",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-161353",
+    "source": "NIST NVD",
+    "published": "2026-12-29",
+    "summary": "langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unvalidated node URLs. Attackers can create a workflow with an HTTP Request node targeting loopback, private or link-local addresses, run it via POST /workflow/run/{wfUuid}, and rea"
   }
 ]
