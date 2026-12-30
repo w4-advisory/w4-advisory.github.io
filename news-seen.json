@@ -2702,7 +2702,8 @@
     "article_url": "https://news.ycombinator.com/item?id=51104172",
     "source": "news.ycombinator.com",
     "published": "2026-12-29",
-    "summary": "with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile & cricumvent ads on e.g. Spotify / Youtube / others. One can easily save a few 100 bucks / year by not having to subscribe anymore, e.g. to spotify This ofc is illegal (and unethical) and a risk, one can get sued, banned, it takes effort & h"
+    "summary": "with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile & cricumvent ads on e.g. Spotify / Youtube / others. One can easily save a few 100 bucks / year by not having to subscribe anymore, e.g. to spotify This ofc is illegal (and unethical) and a risk, one can get sued, banned, it takes effort & h",
+    "aliases": []
   },
   {
     "id": "6771e23845df00be",
@@ -2711,7 +2712,8 @@
     "article_url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
     "source": "theguardian.com",
     "published": "2026-12-29",
-    "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes"
+    "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes",
+    "aliases": []
   },
   {
     "id": "459a5ffefccdce74",
@@ -2720,7 +2722,8 @@
     "article_url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
     "source": "Embrace The Red",
     "published": "2026-12-29",
-    "summary": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account. I talked"
+    "summary": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account. I talked",
+    "aliases": []
   },
   {
     "id": "730e1fddec479f5b",
@@ -2729,6 +2732,60 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-161353",
     "source": "NIST NVD",
     "published": "2026-12-29",
-    "summary": "langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unvalidated node URLs. Attackers can create a workflow with an HTTP Request node targeting loopback, private or link-local addresses, run it via POST /workflow/run/{wfUuid}, and rea"
+    "summary": "langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unvalidated node URLs. Attackers can create a workflow with an HTTP Request node targeting loopback, private or link-local addresses, run it via POST /workflow/run/{wfUuid}, and rea",
+    "aliases": []
+  },
+  {
+    "id": "0786fe868dfc189e",
+    "title": "CVE-2026-162187: A weakness has been identified in letta-ai letta-code up to 0.34.124. Affected is the function normalizeScopePath of the file src/permissions/read-only-shell.ts of the…",
+    "url": "https://github.com/advisories/GHSA-4mcc-x6ff-753j",
+    "article_url": "https://github.com/advisories/GHSA-4mcc-x6ff-753j",
+    "source": "GitHub Security Advisories",
+    "published": "2026-12-30",
+    "summary": "A weakness has been identified in letta-ai letta-code up to 0.34.124. Affected is the function normalizeScopePath of the file src/permissions/read-only-shell.ts of the component Permission Checker. This manipulation causes file inclusion. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used fo",
+    "aliases": [
+      {
+        "title": "CVE-2026-162187: A weakness has been identified in letta-ai letta-code up to 0.34.124. Affected is the function normalizeScopePath of the file src/permissions/read-only-shell.ts of the…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162187",
+        "source": "NIST NVD",
+        "published": "2026-12-30"
+      }
+    ]
+  },
+  {
+    "id": "e86dd21eb2ddbb31",
+    "title": "Oxford researchers develop AI tool to predict heart attack risk years ahead",
+    "url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk",
+    "article_url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk",
+    "source": "euronews.com",
+    "published": "2026-12-30",
+    "summary": "The technology can identify warning signs of cardiovascular disease from routine heart scans without the need for contrast dye injections or additional radiation."
+  },
+  {
+    "id": "bca4ff1edb636571",
+    "title": "CVE-2026-162173: A vulnerability was identified in NocoBase up to 2.2.65. Affected is the function get of the file packages/plugins/@nocobase/plugin-ai/src/server/plugin.ts of the…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162173",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-162173",
+    "source": "NIST NVD",
+    "published": "2026-12-30",
+    "summary": "A vulnerability was identified in NocoBase up to 2.2.65. Affected is the function get of the file packages/plugins/@nocobase/plugin-ai/src/server/plugin.ts of the component nocobase-plugin-ai. Such manipulation of the argument filterByTk leads to incorrect authorization. The attack can be executed remotely. Upgrading to version 2.2.66 is able to address this"
+  },
+  {
+    "id": "590a91805d49675e",
+    "title": "Claude Desktop privacy backlash tests Anthropic's safety pitch",
+    "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+    "article_url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+    "source": "cnbc.com",
+    "published": "2026-12-30",
+    "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access."
+  },
+  {
+    "id": "b5b5fb21d9c6878e",
+    "title": "Meta AI chief says AI will hollow out economy, uses slur in leaked talk",
+    "url": "https://www.smh.com.au/business/entrepreneurship/meta-ai-chief-calls-humans-retards-says-ai-will-hollow-out-economy-20261230-p61pbj.html",
+    "article_url": "https://www.smh.com.au/business/entrepreneurship/meta-ai-chief-calls-humans-retards-says-ai-will-hollow-out-economy-20261230-p61pbj.html",
+    "source": "smh.com.au",
+    "published": "2026-12-30",
+    "summary": "Nervous laughter greeted Alexandr Wang when he told his audience that companies like Meta would hollow out the economy."
   }
 ]
