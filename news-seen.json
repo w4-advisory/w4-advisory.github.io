@@ -2759,7 +2759,8 @@
     "article_url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk",
     "source": "euronews.com",
     "published": "2026-12-30",
-    "summary": "The technology can identify warning signs of cardiovascular disease from routine heart scans without the need for contrast dye injections or additional radiation."
+    "summary": "The technology can identify warning signs of cardiovascular disease from routine heart scans without the need for contrast dye injections or additional radiation.",
+    "aliases": []
   },
   {
     "id": "bca4ff1edb636571",
@@ -2768,7 +2769,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-162173",
     "source": "NIST NVD",
     "published": "2026-12-30",
-    "summary": "A vulnerability was identified in NocoBase up to 2.2.65. Affected is the function get of the file packages/plugins/@nocobase/plugin-ai/src/server/plugin.ts of the component nocobase-plugin-ai. Such manipulation of the argument filterByTk leads to incorrect authorization. The attack can be executed remotely. Upgrading to version 2.2.66 is able to address this"
+    "summary": "A vulnerability was identified in NocoBase up to 2.2.65. Affected is the function get of the file packages/plugins/@nocobase/plugin-ai/src/server/plugin.ts of the component nocobase-plugin-ai. Such manipulation of the argument filterByTk leads to incorrect authorization. The attack can be executed remotely. Upgrading to version 2.2.66 is able to address this",
+    "aliases": []
   },
   {
     "id": "590a91805d49675e",
@@ -2777,7 +2779,8 @@
     "article_url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
     "source": "cnbc.com",
     "published": "2026-12-30",
-    "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access."
+    "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+    "aliases": []
   },
   {
     "id": "b5b5fb21d9c6878e",
@@ -2786,6 +2789,51 @@
     "article_url": "https://www.smh.com.au/business/entrepreneurship/meta-ai-chief-calls-humans-retards-says-ai-will-hollow-out-economy-20261230-p61pbj.html",
     "source": "smh.com.au",
     "published": "2026-12-30",
-    "summary": "Nervous laughter greeted Alexandr Wang when he told his audience that companies like Meta would hollow out the economy."
+    "summary": "Nervous laughter greeted Alexandr Wang when he told his audience that companies like Meta would hollow out the economy.",
+    "aliases": []
+  },
+  {
+    "id": "be17ad9af8ae8aa4",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "article_url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "source": "BleepingComputer",
+    "published": "2026-12-31",
+    "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]"
+  },
+  {
+    "id": "7920c6d0f5a223f0",
+    "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+    "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+    "source": "Dark Reading",
+    "published": "2026-12-31",
+    "summary": ""
+  },
+  {
+    "id": "441c3231eb5af8d2",
+    "title": "CVE-2026-159971: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Gemini Labs Site Reviews site-reviews allows Stored XSS.This issue…",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159971",
+    "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-159971",
+    "source": "NIST NVD",
+    "published": "2026-12-31",
+    "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Gemini Labs Site Reviews site-reviews allows Stored XSS.This issue affects Site Reviews: from n/a before 8.3.11."
+  },
+  {
+    "id": "a1f7b92593253b15",
+    "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+    "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+    "article_url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+    "source": "SecurityWeek",
+    "published": "2026-12-31",
+    "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards."
+  },
+  {
+    "id": "60900eeaf7f6d611",
+    "title": "Chicane: Open-source deception proxy for AI attackers",
+    "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+    "article_url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+    "source": "Help Net Security",
+    "published": "2026-12-31",
+    "summary": "Manifold Security’s Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy APIs and false confirmations that their edits went through. Ordinary visitors reach the real application. A 403 response tells an agent its approach failed, so it changes headers or tools and moves to another "
   }
 ]
