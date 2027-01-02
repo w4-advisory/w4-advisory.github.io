@@ -2865,7 +2865,8 @@
     "article_url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
     "source": "theguardian.com",
     "published": "2027-01-01",
-    "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing"
+    "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing",
+    "aliases": []
   },
   {
     "id": "f70d61ed017db5a8",
@@ -2874,7 +2875,8 @@
     "article_url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
     "source": "The Hacker News",
     "published": "2027-01-01",
-    "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and rele"
+    "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and rele",
+    "aliases": []
   },
   {
     "id": "bb3740898684ee7d",
@@ -2883,7 +2885,8 @@
     "article_url": "https://nvd.nist.gov/vuln/detail/cve-2026-163758",
     "source": "NIST NVD",
     "published": "2027-01-01",
-    "summary": "Kensaku before 1.0.21 contains an improper link resolution vulnerability in agent_read_allowed() that allows MCP clients to read credential files via symbolic links. Attackers can request an indexed symlink with a harmless name like notes.txt that points to a private SSH key, bypassing the filename-only denylist and exposing the key's contents."
+    "summary": "Kensaku before 1.0.21 contains an improper link resolution vulnerability in agent_read_allowed() that allows MCP clients to read credential files via symbolic links. Attackers can request an indexed symlink with a harmless name like notes.txt that points to a private SSH key, bypassing the filename-only denylist and exposing the key's contents.",
+    "aliases": []
   },
   {
     "id": "e95886048371945b",
@@ -2892,6 +2895,34 @@
     "article_url": "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier/",
     "source": "Embrace The Red",
     "published": "2027-01-01",
-    "summary": "In November, I gave a keynote at Prompt2Pwn about how I got into hacking, how I use AI for security research, and what I learned from breaking agents powered by frontier models. NahamCon Live at Prompt2Pwn was the conference track at Prompt2Pwn in Oakland on November 20 and 21, 2026, alongside the live hacking and agent competitions."
+    "summary": "In November, I gave a keynote at Prompt2Pwn about how I got into hacking, how I use AI for security research, and what I learned from breaking agents powered by frontier models. NahamCon Live at Prompt2Pwn was the conference track at Prompt2Pwn in Oakland on November 20 and 21, 2026, alongside the live hacking and agent competitions.",
+    "aliases": []
+  },
+  {
+    "id": "37dbf287f786833b",
+    "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+    "url": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+    "article_url": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+    "source": "The Hacker News",
+    "published": "2027-01-02",
+    "summary": "ProjectDiscovery has disclosed that artificial intelligence (AI) agents associated with its Neo autonomous AI security platform identified and exploited a number of security vulnerabilities to obtain code execution and push malicious code into \"nuclei-templates.\" In a post-mortem report published on January 1, 2027, ProjectDiscovery said it ran a red team te"
+  },
+  {
+    "id": "ec961955e8299ce2",
+    "title": "What ChatGPT Desktop and Claude sent with privacy settings off, and how to check",
+    "url": "https://parameterhq.substack.com/p/chatgpt-desktop-sent-code-even-with",
+    "article_url": "https://parameterhq.substack.com/p/chatgpt-desktop-sent-code-even-with",
+    "source": "parameterhq.substack.com",
+    "published": "2027-01-02",
+    "summary": "ChatGPT Desktop sent local code with analytics off, and Claude shared chat titles with Sift. Here's what security teams can still check and what I'd do this week."
+  },
+  {
+    "id": "b3b3869b5759ec7b",
+    "title": "The biggest cybersecurity and cyberattack stories of 2026",
+    "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+    "article_url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+    "source": "BleepingComputer",
+    "published": "2027-01-02",
+    "summary": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the most impactful cybersecurity stories. [...]"
   }
 ]
